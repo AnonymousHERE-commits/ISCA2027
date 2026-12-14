@@ -8,7 +8,7 @@
 
 **Versal-board inference with ROS 2 / Gazebo visualization.** The complete demonstration is shown above as a looping preview. [Watch the MP4](docs/media/ros2-gazebo-versal-demo.mp4) · [Demonstration and runtime context](docs/DEMONSTRATION.md) · [Manuscript](paper/SPLICE-V.pdf)
 
-[Architecture](docs/ARCHITECTURE.md) · [Results and plots](docs/RESULTS.md) · [Build and run](docs/BUILD_AND_RUN.md) · [Source and validation guide](docs/STATUS.md) · [Documentation index](docs/README.md)
+[Detection examples](#splice-in-crowded-scenes) · [Architecture](docs/ARCHITECTURE.md) · [Results and plots](docs/RESULTS.md) · [Build and run](docs/BUILD_AND_RUN.md) · [Source and validation guide](docs/STATUS.md) · [Documentation index](docs/README.md)
 
 ---
 
@@ -30,6 +30,30 @@ The central decomposition separates **fragment means** from **retained cell deta
 | One admissibility mask for the forecast and exact exchange | Keep the early prediction and its later correction in the same candidate domain. |
 | Separate forecast and residual consumers | Overlap ready work and deliver the late correction to the class head while retaining the box detail path. |
 | One integer manifest and internal conformance boundaries | Separate arithmetic correctness, implementation conformance and detector quality. |
+
+## SPLICE in crowded scenes
+
+Two images from CrowdHuman and two from COCO 2017, each read by the YOLO26 baseline and by SPLICE. They are four of the images on which SPLICE makes fewer errors than the baseline. Every count belongs to its one image, at a score of at least 0.25 and an IoU of 0.5.
+
+**Top row of a figure: what was found.** Left, the annotated objects in white (dotted grey: ignore regions). Middle, the YOLO26 baseline; right, SPLICE. A solid box is a detection matched to an annotated object (blue for the baseline, orange for SPLICE), a dashed yellow box is an annotated object the detector missed, and a red box marked `FP` is a false detection.
+
+**Bottom row: what SPLICE computed on that image.** The first map marks where neighbouring instances meet, on the stride-8 lattice. The next two describe the walk over the cells of the stride-16 lattice: the octave at which it stops and the number of cells it reaches (darker is larger). The last panel shows the competition among candidate boxes: a dashed box had its score lowered, a solid box kept it.
+
+**CrowdHuman `273275,3e94f000c6b0b894`: a crowded crossing at night, 155 annotated persons.** SPLICE finds 92 of them and the baseline 78; 63 against 77 are missed and 3 against 4 detections are false. Along the band of people, where the boundary map is dense, the walk stops early and stays short; over the open background it runs far. The competition lowers none of the 128 candidates.
+
+![CrowdHuman crossing at night: annotations, YOLO26 baseline and SPLICE detections, with SPLICE's boundary map, walk maps and candidate competition](docs/figures/detections/crowdhuman-273275_3e94f000c6b0b894.jpg)
+
+**CrowdHuman `273271,2627d000cece5c2f`: a basketball game in front of a full stand, 104 annotated persons.** SPLICE finds 32 and the baseline 24; 72 against 80 are missed, and SPLICE makes no false detection against the baseline's 2. The walk is again short across the packed stand and long over the hall above it. The competition lowers 2 candidates and keeps 32.
+
+![CrowdHuman basketball game: annotations, YOLO26 baseline and SPLICE detections, with SPLICE's boundary map, walk maps and candidate competition](docs/figures/detections/crowdhuman-273271_2627d000cece5c2f.jpg)
+
+**COCO 2017 `000000091406`: four people behind tables of pizza, 36 annotated objects.** SPLICE finds 10 and the baseline 9; 26 against 27 are missed and 6 against 7 detections are false. The boundary map traces the heads and shoulders of the four people standing side by side. The competition lowers 14 candidates and keeps 3.
+
+![COCO image 000000091406: annotations, YOLO26 baseline and SPLICE detections, with SPLICE's boundary map, walk maps and candidate competition](docs/figures/detections/coco-000000091406.jpg)
+
+**COCO 2017 `000000435081`: a mosaic of sixteen food photographs, 62 annotated objects.** Both detectors find 19 objects; SPLICE makes 6 false detections and the baseline 7. The boundary map follows the outlines of objects across the tiles. The competition lowers 18 candidates and keeps 17.
+
+![COCO image 000000435081: annotations, YOLO26 baseline and SPLICE detections, with SPLICE's boundary map, walk maps and candidate competition](docs/figures/detections/coco-000000435081.jpg)
 
 ## Demonstration
 

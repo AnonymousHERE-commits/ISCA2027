@@ -12,6 +12,7 @@
 | Reproduce CPU checks | [Build and run](BUILD_AND_RUN.md) → [source and validation guide](STATUS.md) → [test suite](../tests/) |
 | Train and export a detector | [Detector](../detector/README.md) → [Slurm training guide](../detector/hpc/README.md) → [contracts](../contracts/README.md) |
 | Prepare a board build | [Platform](../platform/README.md) → [build and run](BUILD_AND_RUN.md) → [acceptance criteria](../planning/ACCEPTANCE.md) |
+| See detections on crowded images | [Detection examples](../README.md#splice-in-crowded-scenes) → [figure files](figures/detections/README.md) |
 | Inspect the figures | [Results](RESULTS.md) → [metrics JSON](../paper/metrics.json) → [plot generator](../tools/render_paper_figures.py) |
 
 ## Scope and source versions
