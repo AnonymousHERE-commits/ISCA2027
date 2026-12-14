@@ -1,0 +1,24 @@
+# Phase 5: the occluded-pedestrian crossing (primary research scene).
+#
+# Every comparator sees the same scenario ids (factors x seeds).  The critical region of the
+# ego speed x time-to-crossing grid is where perception timing decides the outcome (see
+# docs/08_experiment_plan.md); the 2.0 s level is a non-critical control.
+name: phase5_occlusion
+scenarios:
+  family: occluded_crossing
+  grid:
+    ego_speed_kmh: [40.0, 50.0]
+    ttc_s: [1.4, 1.6, 2.0]
+    overlap: [none, partial, heavy]
+    lighting: [noon, dusk]
+    occluder: [van]
+  seeds: [0, 1, 2, 3, 4]
+comparators:
+  - {name: dpub-yolo26s-gpu, backend: configs/backends/ultralytics_dpub.yaml}
+  - {name: splice-e-fp32-gpu, backend: configs/backends/splice_dfp32.yaml}
+  - {name: native-int8-ve2302, backend: configs/backends/board_native.yaml}
+  - {name: splicev-e-ve2302, backend: configs/backends/board_splicev.yaml}
+  - {name: oracle-perfect, backend: configs/backends/oracle_perfect.yaml}
+baseline: dpub-yolo26s-gpu
+timing_modes: [lockstep-measured, lockstep-deployment, realtime]
+evaluation: {target: either, iou_thr: 0.5, score_thr: 0.35, vis_min: 0.1, h_min: 10.0, k: 2, n: 3}

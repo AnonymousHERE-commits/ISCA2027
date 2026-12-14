@@ -1,0 +1,9 @@
+# Perception node (splicev_perception): admission and timing.
+max_in_flight: 1          # 2 overlaps the next transfer with the current service (remote backends)
+policy: fifo              # fifo | round_robin | priority
+priorities: {0: 0}
+result_timeout_s: 0.5
+max_queue_ms: 0           # host-side admission budget (0 = no stale drop)
+max_result_age_s: 0.25    # results older than this are published but flagged stale
+overlay: true
+overlay_min_score: 0.25        # overlay drawing only (detections below are still published)

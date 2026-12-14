@@ -1,0 +1,9 @@
+# Published YOLO26-N on the workstation GPU (model version Dpub; the size is in the weights' identity).  pip install ultralytics
+# The other sizes: ultralytics_dpub.yaml (S), ultralytics_yolo26{n,m}.yaml
+type: ultralytics
+weights: weights/yolo26/yolo26n.pt   # repository file (Git LFS), checked against weights/manifest.json
+device: "0"
+conf: 0.05
+imgsz: 640
+half: false
+model_version: Dpub

@@ -1,0 +1,170 @@
+{
+  "crossing_critical": {
+    "description": "critical case: 40 km/h, TTC 1.4 s, second pedestrian heavily overlapping, dusk",
+    "factors": {
+      "distractors": 2,
+      "ego_speed_kmh": 40,
+      "jitter": true,
+      "lighting": "dusk",
+      "occluder": "van",
+      "overlap": "heavy",
+      "ped_asset": "actor",
+      "ped_speed_mps": 1.4,
+      "ttc_s": 1.4
+    },
+    "family": "occluded_crossing",
+    "scenario_id": "8fcda1451388",
+    "seed": 0
+  },
+  "crossing_demo": {
+    "description": "demonstration case: 40 km/h, TTC 1.6 s, two overlapping pedestrians, noon",
+    "factors": {
+      "distractors": 2,
+      "ego_speed_kmh": 40,
+      "jitter": true,
+      "lighting": "noon",
+      "occluder": "van",
+      "overlap": "heavy",
+      "ped_asset": "actor",
+      "ped_speed_mps": 1.4,
+      "ttc_s": 1.6
+    },
+    "family": "occluded_crossing",
+    "scenario_id": "15d61c55bb73",
+    "seed": 0
+  },
+  "crossing_nominal": {
+    "description": "pedestrian steps out from behind a parked van, 50 km/h, TTC 2.0 s, noon",
+    "factors": {
+      "distractors": 2,
+      "ego_speed_kmh": 50,
+      "jitter": true,
+      "lighting": "noon",
+      "occluder": "van",
+      "overlap": "none",
+      "ped_asset": "actor",
+      "ped_speed_mps": 1.4,
+      "ttc_s": 2.0
+    },
+    "family": "occluded_crossing",
+    "scenario_id": "b0a22a38f4f6",
+    "seed": 0
+  },
+  "crowd_crossing": {
+    "description": "a group of 4 steps out from behind a parked row while 2 cross the other way, walkers on both sidewalks, 3 people at a stop; 30 km/h, TTC 2.0 s, noon",
+    "factors": {
+      "counter": 2,
+      "ego_speed_kmh": 30.0,
+      "far_parked": 2,
+      "group": 4,
+      "jitter": true,
+      "lighting": "noon",
+      "parked": 3,
+      "ped_asset": "actor",
+      "ped_speed_mps": 1.4,
+      "poles": 3,
+      "spacing": "tight",
+      "standing": 3,
+      "ttc_s": 2.0,
+      "walkers": 4
+    },
+    "family": "crowd_crossing",
+    "scenario_id": "2887ac72f5ec",
+    "seed": 0
+  },
+  "crowd_dusk_dense": {
+    "description": "the densest crossing: 8 + 6 pedestrians, 6 walkers, 5 at the stop; 40 km/h, TTC 1.8 s, dusk",
+    "factors": {
+      "counter": 6,
+      "ego_speed_kmh": 40.0,
+      "far_parked": 3,
+      "group": 8,
+      "jitter": true,
+      "lighting": "dusk",
+      "parked": 4,
+      "ped_asset": "actor",
+      "ped_speed_mps": 1.4,
+      "poles": 3,
+      "spacing": "tight",
+      "standing": 5,
+      "ttc_s": 1.8,
+      "walkers": 6
+    },
+    "family": "crowd_crossing",
+    "scenario_id": "dd9c9f5973c2",
+    "seed": 0
+  },
+  "crowd_intertwined": {
+    "description": "6 + 4 pedestrians crossing in opposite directions in interleaved lanes 0.6 m apart, 6 walkers, 4 at the stop; 30 km/h, TTC 2.0 s, noon",
+    "factors": {
+      "counter": 4,
+      "ego_speed_kmh": 30.0,
+      "far_parked": 2,
+      "group": 6,
+      "jitter": true,
+      "lighting": "noon",
+      "parked": 4,
+      "ped_asset": "actor",
+      "ped_speed_mps": 1.4,
+      "poles": 3,
+      "spacing": "tight",
+      "standing": 4,
+      "ttc_s": 2.0,
+      "walkers": 6
+    },
+    "family": "crowd_crossing",
+    "scenario_id": "f9685f8d635f",
+    "seed": 1
+  },
+  "crowd_night": {
+    "description": "5 + 3 pedestrians in lanes 1 m apart under street lights; 30 km/h, TTC 2.0 s, night",
+    "factors": {
+      "counter": 3,
+      "ego_speed_kmh": 30.0,
+      "far_parked": 2,
+      "group": 5,
+      "jitter": true,
+      "lighting": "night",
+      "parked": 3,
+      "ped_asset": "actor",
+      "ped_speed_mps": 1.4,
+      "poles": 3,
+      "spacing": "loose",
+      "standing": 3,
+      "ttc_s": 2.0,
+      "walkers": 4
+    },
+    "family": "crowd_crossing",
+    "scenario_id": "2ff6178b7f60",
+    "seed": 0
+  },
+  "multicam_9": {
+    "description": "nine triggered cameras on one vehicle (Phase 6 timing, realtime mode)",
+    "factors": {
+      "cameras": 9,
+      "distractors": 2,
+      "ego_speed_kmh": 30.0,
+      "jitter": true,
+      "lighting": "noon",
+      "occluder": "van",
+      "overlap": "none",
+      "ped_asset": "actor",
+      "ped_speed_mps": 1.4,
+      "triggered": true,
+      "ttc_s": 1.6
+    },
+    "family": "multicam",
+    "scenario_id": "d476cd2c6922",
+    "seed": 0
+  },
+  "smoke": {
+    "description": "plumbing: red primitive pedestrians for the mock detector, 10 km/h",
+    "factors": {
+      "ego_speed_kmh": 10.0,
+      "lighting": "noon"
+    },
+    "family": "smoke",
+    "scenario_id": "e692997e4709",
+    "seed": 0
+  }
+}

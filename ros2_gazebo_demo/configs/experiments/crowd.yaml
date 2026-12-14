@@ -1,0 +1,27 @@
+# Crowded, occluded, intertwined crossings: detection under crowding, in the closed loop.
+#
+# A group steps out from behind a row of parked vehicles while a counter-flow crosses through it
+# in interleaved lanes (docs/08_experiment_plan.md, "Crowded crossings").  The cells cross the
+# group size, the counter-flow, the lane spacing and the light; the speed and the time to the
+# first pedestrian's lane stay fixed, so the critical delay of a cell is set by the crowd's
+# geometry (the nearest lane), not by the declared TTC.  The YOLO26 sizes on the GPU are the
+# detectors; the oracle is the bound.  4 comparators x 16 cells x 3 seeds = 192 lockstep episodes.
+name: crowd
+scenarios:
+  family: crowd_crossing
+  grid:
+    ego_speed_kmh: [30.0]
+    ttc_s: [2.0]
+    group: [4, 8]
+    counter: [0, 4]
+    spacing: [tight, loose]
+    lighting: [noon, dusk]
+  seeds: [0, 1, 2]
+comparators:
+  - {name: dpub-yolo26s-gpu, backend: configs/backends/ultralytics_dpub.yaml}
+  - {name: dpub-yolo26n-gpu, backend: configs/backends/ultralytics_yolo26n.yaml}
+  - {name: dpub-yolo26m-gpu, backend: configs/backends/ultralytics_yolo26m.yaml}
+  - {name: oracle-perfect, backend: configs/backends/oracle_perfect.yaml}
+baseline: dpub-yolo26s-gpu
+timing_modes: [lockstep-measured]
+evaluation: {target: either, iou_thr: 0.5, score_thr: 0.35, vis_min: 0.1, h_min: 10.0, k: 2, n: 3}

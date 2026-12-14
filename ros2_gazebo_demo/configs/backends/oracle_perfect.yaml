@@ -1,0 +1,4 @@
+# Ground-truth stand-in: the controller's upper bound (label ORACLE, never a detector).
+type: oracle
+profile: perfect
+seed: 0

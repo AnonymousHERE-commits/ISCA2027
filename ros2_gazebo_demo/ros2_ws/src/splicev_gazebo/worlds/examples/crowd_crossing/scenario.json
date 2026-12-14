@@ -1,0 +1,483 @@
+{
+  "cameras": [
+    {
+      "camera_id": 0,
+      "far": 300.0,
+      "gt_boxes": true,
+      "height": 640,
+      "hfov": 1.2217304763960306,
+      "name": "front",
+      "near": 0.1,
+      "pitch": 0.0,
+      "rate_hz": 30.0,
+      "roll": 0.0,
+      "triggered": false,
+      "width": 640,
+      "x": 1.2,
+      "y": 0.0,
+      "yaw": 0.0,
+      "z": 1.45
+    }
+  ],
+  "duration_s": 23.7,
+  "ego": {
+    "height": 1.55,
+    "length": 4.5,
+    "mass": 1200.0,
+    "track": 1.6,
+    "v0": 8.333333333333334,
+    "wheel_radius": 0.33,
+    "wheelbase": 2.7,
+    "width": 1.8,
+    "x": -32.4,
+    "y": -1.75,
+    "yaw": 0.0
+  },
+  "factors": {
+    "counter": 2,
+    "ego_speed_kmh": 30.0,
+    "far_parked": 2,
+    "group": 4,
+    "jitter": true,
+    "lighting": "noon",
+    "parked": 3,
+    "ped_asset": "actor",
+    "ped_speed_mps": 1.4,
+    "poles": 3,
+    "spacing": "tight",
+    "standing": 3,
+    "ttc_s": 2.0,
+    "walkers": 4
+  },
+  "family": "crowd_crossing",
+  "lighting": {
+    "ambient": [
+      0.45,
+      0.45,
+      0.48
+    ],
+    "background": [
+      0.62,
+      0.74,
+      0.88
+    ],
+    "name": "noon",
+    "shadows": true,
+    "street_lights": false,
+    "sun_diffuse": [
+      0.95,
+      0.95,
+      0.92
+    ],
+    "sun_direction": [
+      -0.35,
+      0.25,
+      -0.9
+    ],
+    "sun_specular": [
+      0.3,
+      0.3,
+      0.3
+    ]
+  },
+  "occluders": [
+    {
+      "clearance": 0.25,
+      "color": [
+        0.92,
+        0.92,
+        0.94
+      ],
+      "height": 2.3,
+      "kind": "van",
+      "label": 21,
+      "length": 5.2,
+      "name": "parked_1_van",
+      "width": 2.0,
+      "x": 67.457,
+      "y": -4.7,
+      "yaw": 0.0
+    },
+    {
+      "clearance": 0.35,
+      "color": [
+        0.85,
+        0.86,
+        0.88
+      ],
+      "height": 3.1,
+      "kind": "truck",
+      "label": 22,
+      "length": 7.2,
+      "name": "parked_2_truck",
+      "width": 2.2,
+      "x": 60.066,
+      "y": -4.800000000000001,
+      "yaw": 0.0
+    },
+    {
+      "clearance": 0.25,
+      "color": [
+        0.92,
+        0.92,
+        0.94
+      ],
+      "height": 2.3,
+      "kind": "van",
+      "label": 23,
+      "length": 5.2,
+      "name": "parked_3_van",
+      "width": 2.0,
+      "x": 52.577,
+      "y": -4.7,
+      "yaw": 0.0
+    },
+    {
+      "clearance": 0.22,
+      "color": [
+        0.15,
+        0.2,
+        0.32
+      ],
+      "height": 1.75,
+      "kind": "suv",
+      "label": 26,
+      "length": 4.7,
+      "name": "far_1_suv",
+      "width": 1.9,
+      "x": 67.107,
+      "y": 4.75,
+      "yaw": 3.141592653589793
+    },
+    {
+      "clearance": 0.25,
+      "color": [
+        0.92,
+        0.92,
+        0.94
+      ],
+      "height": 2.3,
+      "kind": "van",
+      "label": 27,
+      "length": 5.2,
+      "name": "far_2_van",
+      "width": 2.0,
+      "x": 77.707,
+      "y": 4.7,
+      "yaw": 3.141592653589793
+    },
+    {
+      "clearance": 0.0,
+      "color": [
+        0.35,
+        0.36,
+        0.38
+      ],
+      "height": 3.6,
+      "kind": "pole",
+      "label": 0,
+      "length": 0.3,
+      "name": "pole_1",
+      "width": 0.3,
+      "x": 51.785,
+      "y": -6.35,
+      "yaw": 0.0
+    },
+    {
+      "clearance": 0.0,
+      "color": [
+        0.35,
+        0.36,
+        0.38
+      ],
+      "height": 3.6,
+      "kind": "pole",
+      "label": 0,
+      "length": 0.3,
+      "name": "pole_2",
+      "width": 0.3,
+      "x": 63.833,
+      "y": 6.35,
+      "yaw": 0.0
+    },
+    {
+      "clearance": 0.0,
+      "color": [
+        0.35,
+        0.36,
+        0.38
+      ],
+      "height": 3.6,
+      "kind": "pole",
+      "label": 0,
+      "length": 0.3,
+      "name": "pole_3",
+      "width": 0.3,
+      "x": 75.751,
+      "y": -6.35,
+      "yaw": 0.0
+    }
+  ],
+  "pedestrians": [
+    {
+      "asset": "actor",
+      "end": [
+        73.014,
+        6.243
+      ],
+      "height": 1.669,
+      "label": 11,
+      "name": "ped_1",
+      "radius": 0.25,
+      "role": "hazard",
+      "speed": 1.269,
+      "start": [
+        73.014,
+        -4.61
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": 21.002
+    },
+    {
+      "asset": "actor",
+      "end": [
+        70.605,
+        6.131
+      ],
+      "height": 1.658,
+      "label": 12,
+      "name": "ped_2",
+      "radius": 0.25,
+      "role": "hazard",
+      "speed": 1.35,
+      "start": [
+        70.605,
+        -5.313
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": 18.631
+    },
+    {
+      "asset": "actor",
+      "end": [
+        71.8,
+        6.057
+      ],
+      "height": 1.802,
+      "label": 13,
+      "name": "ped_3",
+      "radius": 0.25,
+      "role": "hazard",
+      "speed": 1.358,
+      "start": [
+        71.8,
+        -5.004
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": 18.516
+    },
+    {
+      "asset": "actor",
+      "end": [
+        73.637,
+        6.143
+      ],
+      "height": 1.642,
+      "label": 14,
+      "name": "ped_4",
+      "radius": 0.25,
+      "role": "hazard",
+      "speed": 1.304,
+      "start": [
+        73.637,
+        -4.755
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": 21.819
+    },
+    {
+      "asset": "actor",
+      "end": [
+        71.185,
+        -4.731
+      ],
+      "height": 1.712,
+      "label": 41,
+      "name": "cross_1",
+      "radius": 0.25,
+      "role": "hazard",
+      "speed": 1.419,
+      "start": [
+        71.185,
+        6.483
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": 24.925
+    },
+    {
+      "asset": "actor",
+      "end": [
+        72.434,
+        -4.711
+      ],
+      "height": 1.699,
+      "label": 42,
+      "name": "cross_2",
+      "radius": 0.25,
+      "role": "hazard",
+      "speed": 1.231,
+      "start": [
+        72.434,
+        6.389
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": 29.044
+    },
+    {
+      "asset": "actor",
+      "end": [
+        89.018,
+        -6.983
+      ],
+      "height": 1.67,
+      "label": 61,
+      "name": "walker_1",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 1.434,
+      "start": [
+        55.022,
+        -6.983
+      ],
+      "start_delay": 0.837,
+      "trigger_gap": null
+    },
+    {
+      "asset": "actor",
+      "end": [
+        50.437,
+        7.248
+      ],
+      "height": 1.633,
+      "label": 62,
+      "name": "walker_2",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 1.319,
+      "start": [
+        81.708,
+        7.248
+      ],
+      "start_delay": 0.271,
+      "trigger_gap": null
+    },
+    {
+      "asset": "actor",
+      "end": [
+        54.75,
+        -7.621
+      ],
+      "height": 1.78,
+      "label": 63,
+      "name": "walker_3",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 1.237,
+      "start": [
+        84.067,
+        -7.621
+      ],
+      "start_delay": 0.57,
+      "trigger_gap": null
+    },
+    {
+      "asset": "actor",
+      "end": [
+        89.145,
+        7.928
+      ],
+      "height": 1.762,
+      "label": 64,
+      "name": "walker_4",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 1.356,
+      "start": [
+        57.003,
+        7.928
+      ],
+      "start_delay": 0.299,
+      "trigger_gap": null
+    },
+    {
+      "asset": "actor",
+      "end": [
+        79.3851,
+        8.6527
+      ],
+      "height": 1.714,
+      "label": 81,
+      "name": "standing_1",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 0.0,
+      "start": [
+        79.376,
+        8.656
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": null
+    },
+    {
+      "asset": "actor",
+      "end": [
+        80.1205,
+        8.6655
+      ],
+      "height": 1.766,
+      "label": 82,
+      "name": "standing_2",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 0.0,
+      "start": [
+        80.127,
+        8.658
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": null
+    },
+    {
+      "asset": "actor",
+      "end": [
+        80.8221,
+        8.5484
+      ],
+      "height": 1.769,
+      "label": 83,
+      "name": "standing_3",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 0.0,
+      "start": [
+        80.816,
+        8.556
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": null
+    }
+  ],
+  "physics_step_s": 0.001,
+  "road": {
+    "buildings": true,
+    "lane_width": 3.5,
+    "lanes": 2,
+    "parking_width": 2.4,
+    "sidewalk_width": 3.0,
+    "x_max": 220.0,
+    "x_min": -57.4
+  },
+  "scenario_id": "2887ac72f5ec",
+  "seed": 0,
+  "world_name": "splicev"
+}

@@ -1,0 +1,10 @@
+# Phase 2: simulation plumbing with the mock detector (red primitive pedestrians).
+name: phase2_smoke
+scenarios:
+  family: smoke
+  grid: {}
+  seeds: [0]
+comparators:
+  - {name: mock, backend: configs/backends/mock.yaml}
+  - {name: board-mock, backend: configs/backends/board_mock.yaml}
+evaluation: {target: either, iou_thr: 0.5, score_thr: 0.35}

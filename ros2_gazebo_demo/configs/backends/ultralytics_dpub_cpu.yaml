@@ -1,0 +1,10 @@
+# Published YOLO26-S on the CPU (model version Dpub) -- for demonstrations and CI, where no GPU
+# exists.  Inference takes ~100-300 ms per frame on a CPU, so use it in lockstep runs, and with
+# latency_mode:=declared when the comparison must not depend on this machine's speed.
+type: ultralytics
+weights: yolo26s.pt   # bare name: Ultralytics downloads it (CI has no LFS content); checked against the manifest
+device: cpu
+conf: 0.05
+imgsz: 640
+half: false
+model_version: Dpub

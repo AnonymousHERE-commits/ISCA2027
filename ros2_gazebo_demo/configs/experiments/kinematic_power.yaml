@@ -1,0 +1,17 @@
+# ROS-free kinematic study: harness checks and simulation-based power analysis.
+# The oracle profiles are illustrative stand-ins, not estimates of any detector.
+name: kinematic_power
+scenarios:
+  family: occluded_crossing
+  grid:
+    ego_speed_kmh: [40.0, 50.0]
+    ttc_s: [1.4, 1.6]
+    overlap: [none, heavy]
+  seeds: [0, 1, 2]
+kinematic:
+  baseline: sensitive-deploy
+  comparators:
+    - {name: sensitive-deploy, profile: occlusion-sensitive, timing: versal-deployment}
+    - {name: robust-deploy, profile: occlusion-robust, timing: versal-deployment}
+    - {name: robust-hil-1gbe, profile: occlusion-robust, timing: versal-hil-1gbe}
+evaluation: {target: either, iou_thr: 0.5, score_thr: 0.35, vis_min: 0.1, h_min: 10.0, k: 2, n: 3}

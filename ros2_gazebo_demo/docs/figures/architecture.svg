@@ -1,0 +1,73 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 560' width='1200' height='560'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#444'/></marker></defs>
+<rect width='1200' height='560' fill='white'/>
+<text x='600.0' y='30' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='19' font-weight='bold' fill='#222'>SPLICE-V in the perception loop of a simulated vehicle</text>
+<rect x='20' y='50' width='330' height='420' rx='12' fill='#eef4fb' stroke='#4a78b0' stroke-width='1.6'/>
+<text x='34' y='74' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#4a78b0'>Gazebo Harmonic server  ·  Ogre2</text>
+<rect x='440' y='50' width='320' height='420' rx='12' fill='#f1f7ef' stroke='#4f8a4a' stroke-width='1.6'/>
+<text x='454' y='74' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#4f8a4a'>ROS 2 Jazzy  ·  workstation</text>
+<rect x='850' y='50' width='330' height='200' rx='12' fill='#fbf5ec' stroke='#b07a2a' stroke-width='1.6'/>
+<text x='864' y='74' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b07a2a'>detector backends  ·  workstation</text>
+<rect x='850' y='270' width='330' height='200' rx='12' fill='#f7eef7' stroke='#8a4f8a' stroke-width='1.6'/>
+<text x='864' y='294' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#8a4f8a'>Versal VE2302  ·  board service</text>
+<path d='M334.0,183.0 L360.0,183.0 L360.0,117.0 L456.0,117.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M334.0,249.0 L372.0,249.0 L372.0,287.0 L456.0,287.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M334.0,377.0 L384.0,377.0 L384.0,202.0 L456.0,202.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M456.0,202.0 L396.0,202.0 L396.0,315.0 L334.0,315.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M456.0,202.0 L408.0,202.0 L408.0,433.0 L334.0,433.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M456.0,372.0 L420.0,372.0 L420.0,117.0 L334.0,117.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M744.0,117.0 L790.0,117.0 L790.0,117.0 L866.0,117.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M744.0,117.0 L810.0,117.0 L810.0,202.0 L866.0,202.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M1015.0,229.0 L1015.0,310.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='1023.0' y='264.5' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#333'>FRAME / RESULT</text>
+<path d='M1015.0,364.0 L1015.0,390.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<path d='M600.0,144.0 L600.0,175.0' fill='none' stroke='#444' stroke-width='1.4' marker-end='url(#a)'/>
+<text x='608.0' y='154.5' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#333'>results_json</text>
+<rect x='36' y='90' width='298' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='185.0' y='110' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>generated world.sdf</text>
+<text x='185.0' y='129' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>paused until the driver starts it</text>
+<rect x='36' y='156' width='298' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='185.0' y='176' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>RGB camera 640×640 @ 30 Hz</text>
+<text x='185.0' y='195' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>→ /ego/front/image  (+ bbox truth)</text>
+<rect x='36' y='222' width='298' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='185.0' y='242' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>splicev::PedestrianScript</text>
+<text x='185.0' y='261' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>→ /splicev/truth/pedestrians</text>
+<rect x='36' y='288' width='298' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='185.0' y='308' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>splicev::CommandWatchdog</text>
+<text x='185.0' y='327' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>← /ego/cmd_vel  · timeout stop</text>
+<rect x='36' y='354' width='298' height='46' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='185.0' y='374' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>Ackermann + OdometryPublisher</text>
+<text x='185.0' y='393' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>→ /ego/odometry_gt</text>
+<rect x='36' y='410' width='298' height='46' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='185.0' y='430' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>splicev::PerceptionMarkers</text>
+<text x='185.0' y='449' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>← /splicev/hazards_gz</text>
+<rect x='456' y='90' width='288' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='600.0' y='110' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>perception node</text>
+<text x='600.0' y='129' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>admission · one result per frame</text>
+<rect x='456' y='175' width='288' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='600.0' y='195' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>controller node</text>
+<text x='600.0' y='214' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>tracker · hazards · braking law</text>
+<rect x='456' y='260' width='288' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='600.0' y='280' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>recorder</text>
+<text x='600.0' y='299' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>frames · truth · ego · control · events</text>
+<rect x='456' y='345' width='288' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='600.0' y='365' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>episode driver</text>
+<text x='600.0' y='384' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>→ /world/splicev/control</text>
+<rect x='456' y='414' width='288' height='42' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='600.0' y='440.0' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>Gazebo GUI: 3-D view + overlay</text>
+<rect x='866' y='90' width='298' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='1015.0' y='110' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>Dpub YOLO26-S · DFP32 SPLICE (GPU)</text>
+<text x='1015.0' y='129' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>mock · oracle (labelled)</text>
+<rect x='866' y='175' width='298' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='1015.0' y='195' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>remote client</text>
+<text x='1015.0' y='214' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>SVH1 over TCP · clock offset</text>
+<rect x='866' y='310' width='298' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='1015.0' y='330' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>SVH1 server (PS, Python)</text>
+<text x='1015.0' y='349' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>admission · board-clock timing · power</text>
+<rect x='866' y='390' width='298' height='54' rx='7' fill='white' stroke='#777' stroke-width='1.1'/>
+<text x='1015.0' y='410' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#111'>runner → AIE-ML array + PL</text>
+<text x='1015.0' y='429' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#555'>mock | splicev (H) | splicev-native</text>
+<text x='20' y='498' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>Truth (bbox cameras, pedestrian poses) reaches only the recorder and the labelled oracle. Lockstep: the world advances only when every</text>
+<text x='20' y='516' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#333'>captured frame is resolved and the controller has ticked; latency is re-applied on the simulation clock (deployment: board response, no Ethernet).</text>
+<text x='20' y='540' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#777'>generated by docs/figures/make_architecture.py</text>
+</svg>

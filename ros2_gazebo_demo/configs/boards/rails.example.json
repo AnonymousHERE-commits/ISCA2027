@@ -1,0 +1,10 @@
+{
+  "_comment": "Template: map each measured rail to its hwmon channel after running `splicev-hil probe --hwmon` (or the implementation's tools/preflight.py). Declare the scope honestly: soc-rails or board.",
+  "scope": "soc-rails",
+  "rails": {
+    "VCC_AIE": {"power": "/sys/class/hwmon/hwmonX/power1_input", "power_scale": 1e-6},
+    "VCCINT": {"power": "/sys/class/hwmon/hwmonY/power1_input", "power_scale": 1e-6},
+    "VCC_RAM": {"current": "/sys/class/hwmon/hwmonZ/curr1_input", "current_scale": 1e-3,
+                "voltage": "/sys/class/hwmon/hwmonZ/in1_input", "voltage_scale": 1e-3}
+  }
+}

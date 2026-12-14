@@ -1,0 +1,11 @@
+# SPLICE (deployed arm e, gate on) in FP32 on the workstation GPU (model version DFP32), from the
+# artifact's implementation (the repository around this folder; splicev_repo: <checkout> selects
+# another) and an image-trained checkpoint (gate G04; ../artifacts/checkpoints/README.md).
+type: splice-torch
+# a checkpoint of your own can also go to weights/splice/ (weights/README.md):
+#   checkpoint: weights/splice/<file>.pt   (relative to this folder)
+checkpoint: ../artifacts/checkpoints/calibrated.pt
+device: cuda:0
+conf: 0.05
+gate: true
+imgsz: 640

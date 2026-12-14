@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>splicev_bringup</name>
+  <version>0.1.0</version>
+  <description>Launch files of the SPLICE-V vehicle experiment: Gazebo (Ogre2) world, ros_gz bridge, perception, control, recording, lockstep.</description>
+  <maintainer email="anonymous@example.com">Anonymous Author(s)</maintainer>
+  <license>Proprietary</license>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>splicev_perception</exec_depend>
+  <exec_depend>splicev_control</exec_depend>
+  <exec_depend>splicev_evaluation</exec_depend>
+  <exec_depend>splicev_gazebo</exec_depend>
+  <exec_depend>splicev_gz_plugins</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

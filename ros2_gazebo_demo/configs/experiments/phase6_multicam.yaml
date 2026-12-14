@@ -1,0 +1,18 @@
+# Phase 6: camera count, phase and admission order on one VE2302 (the manuscript's
+# "one to nine 30-frame/s cameras share one SoC").
+name: phase6_multicam
+scenarios:
+  family: multicam
+  grid:
+    cameras: [1, 3, 6, 9]
+    triggered: [true]
+    ttc_s: [1.6]
+  seeds: [0, 1, 2]
+load:
+  phases: [aligned, staggered]
+  policies: [fifo, priority]
+  links_gbps: [1.0, 10.0]
+  power_protocol: {warmup_s: 30, window_s: 60, interleaved_runs: 5}
+comparators:
+  - {name: splicev-e-ve2302, backend: configs/backends/board_splicev.yaml}
+  - {name: native-int8-ve2302, backend: configs/backends/board_native.yaml}

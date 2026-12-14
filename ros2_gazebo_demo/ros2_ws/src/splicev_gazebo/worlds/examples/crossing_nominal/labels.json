@@ -1,0 +1,22 @@
+{
+  "11": {
+    "instance": "ped_1",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "31": {
+    "instance": "bystander_1",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "32": {
+    "instance": "bystander_2",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "21": {
+    "instance": "parked_van",
+    "class_id": 2,
+    "role": "occluder"
+  }
+}

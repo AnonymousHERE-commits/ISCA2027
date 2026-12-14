@@ -1,0 +1,162 @@
+{
+  "11": {
+    "instance": "ped_1",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "12": {
+    "instance": "ped_2",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "13": {
+    "instance": "ped_3",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "14": {
+    "instance": "ped_4",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "15": {
+    "instance": "ped_5",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "16": {
+    "instance": "ped_6",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "17": {
+    "instance": "ped_7",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "18": {
+    "instance": "ped_8",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "41": {
+    "instance": "cross_1",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "42": {
+    "instance": "cross_2",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "43": {
+    "instance": "cross_3",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "44": {
+    "instance": "cross_4",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "45": {
+    "instance": "cross_5",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "46": {
+    "instance": "cross_6",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "61": {
+    "instance": "walker_1",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "62": {
+    "instance": "walker_2",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "63": {
+    "instance": "walker_3",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "64": {
+    "instance": "walker_4",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "65": {
+    "instance": "walker_5",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "66": {
+    "instance": "walker_6",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "81": {
+    "instance": "standing_1",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "82": {
+    "instance": "standing_2",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "83": {
+    "instance": "standing_3",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "84": {
+    "instance": "standing_4",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "85": {
+    "instance": "standing_5",
+    "class_id": 0,
+    "role": "distractor"
+  },
+  "21": {
+    "instance": "parked_1_van",
+    "class_id": 2,
+    "role": "occluder"
+  },
+  "22": {
+    "instance": "parked_2_truck",
+    "class_id": 2,
+    "role": "occluder"
+  },
+  "23": {
+    "instance": "parked_3_van",
+    "class_id": 2,
+    "role": "occluder"
+  },
+  "24": {
+    "instance": "parked_4_suv",
+    "class_id": 2,
+    "role": "occluder"
+  },
+  "26": {
+    "instance": "far_1_suv",
+    "class_id": 2,
+    "role": "occluder"
+  },
+  "27": {
+    "instance": "far_2_sedan",
+    "class_id": 2,
+    "role": "occluder"
+  },
+  "28": {
+    "instance": "far_3_suv",
+    "class_id": 2,
+    "role": "occluder"
+  }
+}

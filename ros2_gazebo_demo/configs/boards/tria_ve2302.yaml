@@ -1,0 +1,17 @@
+# Tria VE2302 SOM: the board named by the manuscript for run M5 (Sec. 4, Vitis 2025.2).
+board:
+  name: tria_ve2302_som
+  vendor: Tria (Avnet)
+  model: VE2302 SOM
+  part: VE2302
+  address: null                 # fill in
+  ethernet: "verify on the carrier"
+  power_monitors: "inventory required"
+service:
+  port: 9900
+  policy: fifo
+  max_queue_ms: 0
+  io_cpus: [0]
+  worker_cpus: [1]
+  worker_fifo_priority: null
+  priorities: {0: 0}

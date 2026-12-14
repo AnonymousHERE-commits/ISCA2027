@@ -1,0 +1,35 @@
+# Workstation image: ROS 2 Jazzy + Gazebo Harmonic (ros_gz) + this repository, built.
+#
+#   docker build -f docker/Dockerfile.workstation -t splicev-hil:jazzy .
+#   # headless run (EGL); add --gpus all with the NVIDIA container toolkit for GPU rendering
+#   docker run --rm -it --net host --gpus all -v $PWD/runs:/ws/runs splicev-hil:jazzy \
+#       ros2 launch splicev_bringup experiment.launch.py \
+#       scenario_dir:=/ws/ros2_ws/src/splicev_gazebo/worlds/examples/smoke gui:=false headless_rendering:=true \
+#       enable_motion:=true run_root:=/ws/runs
+#
+# --net host lets the perception node reach the VE2302 board service on the lab network.
+FROM ros:jazzy-ros-base
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    SPLICEV_HIL_ROOT=/ws \
+    PYTHONUNBUFFERED=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      ros-jazzy-ros-gz ros-jazzy-vision-msgs ros-jazzy-launch-ros ros-jazzy-rosbag2-storage-mcap \
+      python3-colcon-common-extensions python3-numpy python3-yaml python3-opencv python3-pytest \
+      libxml2-utils libegl1 libgl1 \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /ws
+COPY . /ws
+RUN . /opt/ros/jazzy/setup.sh \
+    && apt-get update \
+    && rosdep update --rosdistro jazzy \
+    && rosdep install --from-paths ros2_ws/src --ignore-src -r -y --rosdistro jazzy \
+    && rm -rf /var/lib/apt/lists/* \
+    && cd ros2_ws && colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+
+RUN printf '#!/bin/bash\nset -e\nsource /opt/ros/jazzy/setup.bash\nsource /ws/ros2_ws/install/setup.bash\nexec "$@"\n' \
+      > /entrypoint.sh && chmod +x /entrypoint.sh
+ENTRYPOINT ["/entrypoint.sh"]
+CMD ["bash"]

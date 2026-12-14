@@ -1,0 +1,75 @@
+{
+  "about": "Model weights kept in this repository (Git LFS); see weights/README.md. `python3 -m splicev_hil weights check` verifies every file against this list.",
+  "files": [
+    {
+      "name": "yolo26n",
+      "file": "weights/yolo26/yolo26n.pt",
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "bytes": 5544453,
+      "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt",
+      "license": "AGPL-3.0 (https://ultralytics.com/license)",
+      "model": "YOLO26-N detection, COCO (80 classes), Ultralytics DetectionModel",
+      "checkpoint_date": "2025-12-15",
+      "trained_with": "ultralytics 8.3.222",
+      "release": "ultralytics/assets v8.4.0",
+      "role": "published YOLO26 size variant",
+      "retrieved": "2026-11-19"
+    },
+    {
+      "name": "yolo26s",
+      "file": "weights/yolo26/yolo26s.pt",
+      "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+      "bytes": 20422725,
+      "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt",
+      "license": "AGPL-3.0 (https://ultralytics.com/license)",
+      "model": "YOLO26-S detection, COCO (80 classes), Ultralytics DetectionModel",
+      "checkpoint_date": "2026-01-05",
+      "trained_with": "ultralytics 8.3.222",
+      "release": "ultralytics/assets v8.4.0",
+      "role": "Dpub baseline (published YOLO26-S)",
+      "retrieved": "2026-11-19"
+    },
+    {
+      "name": "yolo26m",
+      "file": "weights/yolo26/yolo26m.pt",
+      "sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+      "bytes": 44255705,
+      "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m.pt",
+      "license": "AGPL-3.0 (https://ultralytics.com/license)",
+      "model": "YOLO26-M detection, COCO (80 classes), Ultralytics DetectionModel",
+      "checkpoint_date": "2026-01-07",
+      "trained_with": "ultralytics 8.3.222",
+      "release": "ultralytics/assets v8.4.0",
+      "role": "published YOLO26 size variant",
+      "retrieved": "2026-11-19"
+    },
+    {
+      "name": "yolo26l",
+      "file": "weights/yolo26/yolo26l.pt",
+      "sha256": "9fe3c544f2b19bebad7ea41e76d7ad3d88b7c2f10d11d24430c5311f6b32db26",
+      "bytes": 53211173,
+      "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l.pt",
+      "license": "AGPL-3.0 (https://ultralytics.com/license)",
+      "model": "YOLO26-L detection, COCO (80 classes), Ultralytics DetectionModel",
+      "checkpoint_date": "2026-01-04",
+      "trained_with": "ultralytics 8.3.222",
+      "release": "ultralytics/assets v8.4.0",
+      "role": "published YOLO26 size variant",
+      "retrieved": "2026-11-19"
+    },
+    {
+      "name": "yolo26x",
+      "file": "weights/yolo26/yolo26x.pt",
+      "sha256": "9fdd44a31c504547ffb81d2c6d9e6dac3493c8eaa8b0398d3f43bae6c7003e92",
+      "bytes": 118667365,
+      "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x.pt",
+      "license": "AGPL-3.0 (https://ultralytics.com/license)",
+      "model": "YOLO26-X detection, COCO (80 classes), Ultralytics DetectionModel",
+      "checkpoint_date": "2025-12-30",
+      "trained_with": "ultralytics 8.3.222",
+      "release": "ultralytics/assets v8.4.0",
+      "role": "published YOLO26 size variant",
+      "retrieved": "2026-11-19"
+    }
+  ]
+}

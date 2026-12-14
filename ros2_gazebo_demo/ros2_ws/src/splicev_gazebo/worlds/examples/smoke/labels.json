@@ -1,0 +1,12 @@
+{
+  "11": {
+    "instance": "ped_1",
+    "class_id": 0,
+    "role": "hazard"
+  },
+  "31": {
+    "instance": "bystander_1",
+    "class_id": 0,
+    "role": "distractor"
+  }
+}

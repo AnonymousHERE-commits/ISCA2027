@@ -1,0 +1,6 @@
+world,pedestrians,persons_per_frame,persons_max,heavy_share,crowd_share,delta_star_ped1_ms,delta_star_all_ms,binding
+crossing_demo,4,1.114,2,0.1953,0.1314,627,627,ped_1
+crowd_crossing,13,2.237,7,0.2329,0.123,1191.7,899.6,ped_2
+crowd_intertwined,20,3.441,14,0.3126,0.1864,1256.8,538.1,ped_2
+crowd_night,15,2.892,10,0.2297,0.1169,1191.3,707.1,ped_2
+crowd_dusk_dense,25,4.056,15,0.2859,0.1907,828.1,173.5,ped_2

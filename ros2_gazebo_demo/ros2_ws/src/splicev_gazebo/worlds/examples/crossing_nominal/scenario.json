@@ -1,0 +1,169 @@
+{
+  "cameras": [
+    {
+      "camera_id": 0,
+      "far": 300.0,
+      "gt_boxes": true,
+      "height": 640,
+      "hfov": 1.2217304763960306,
+      "name": "front",
+      "near": 0.1,
+      "pitch": 0.0,
+      "rate_hz": 30.0,
+      "roll": 0.0,
+      "triggered": false,
+      "width": 640,
+      "x": 1.2,
+      "y": 0.0,
+      "yaw": 0.0,
+      "z": 1.45
+    }
+  ],
+  "duration_s": 16.4,
+  "ego": {
+    "height": 1.55,
+    "length": 4.5,
+    "mass": 1200.0,
+    "track": 1.6,
+    "v0": 13.88888888888889,
+    "wheel_radius": 0.33,
+    "wheelbase": 2.7,
+    "width": 1.8,
+    "x": -63.2,
+    "y": -1.75,
+    "yaw": 0.0
+  },
+  "factors": {
+    "distractors": 2,
+    "ego_speed_kmh": 50,
+    "jitter": true,
+    "lighting": "noon",
+    "occluder": "van",
+    "overlap": "none",
+    "ped_asset": "actor",
+    "ped_speed_mps": 1.4,
+    "ttc_s": 2.0
+  },
+  "family": "occluded_crossing",
+  "lighting": {
+    "ambient": [
+      0.45,
+      0.45,
+      0.48
+    ],
+    "background": [
+      0.62,
+      0.74,
+      0.88
+    ],
+    "name": "noon",
+    "shadows": true,
+    "street_lights": false,
+    "sun_diffuse": [
+      0.95,
+      0.95,
+      0.92
+    ],
+    "sun_direction": [
+      -0.35,
+      0.25,
+      -0.9
+    ],
+    "sun_specular": [
+      0.3,
+      0.3,
+      0.3
+    ]
+  },
+  "occluders": [
+    {
+      "clearance": 0.25,
+      "color": [
+        0.92,
+        0.92,
+        0.94
+      ],
+      "height": 2.3,
+      "kind": "van",
+      "label": 21,
+      "length": 5.2,
+      "name": "parked_van",
+      "width": 2.0,
+      "x": 60.29727953776733,
+      "y": -4.7,
+      "yaw": 0.0
+    }
+  ],
+  "pedestrians": [
+    {
+      "asset": "actor",
+      "end": [
+        63.43365686084069,
+        4.0
+      ],
+      "height": 1.75,
+      "label": 11,
+      "name": "ped_1",
+      "radius": 0.25,
+      "role": "hazard",
+      "speed": 1.4595681786196286,
+      "start": [
+        63.43365686084069,
+        -5.0
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": 37.76931743105068
+    },
+    {
+      "asset": "actor",
+      "end": [
+        34.31481288319255,
+        7.143795172609147
+      ],
+      "height": 1.7,
+      "label": 31,
+      "name": "bystander_1",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 0.0,
+      "start": [
+        34.31481288319255,
+        7.143795172609147
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": null
+    },
+    {
+      "asset": "actor",
+      "end": [
+        53.09587646863736,
+        7.382989524503606
+      ],
+      "height": 1.7,
+      "label": 32,
+      "name": "bystander_2",
+      "radius": 0.25,
+      "role": "distractor",
+      "speed": 0.0,
+      "start": [
+        53.09587646863736,
+        7.382989524503606
+      ],
+      "start_delay": 0.0,
+      "trigger_gap": null
+    }
+  ],
+  "physics_step_s": 0.001,
+  "road": {
+    "buildings": true,
+    "lane_width": 3.5,
+    "lanes": 2,
+    "parking_width": 2.4,
+    "sidewalk_width": 3.0,
+    "x_max": 220.0,
+    "x_min": -88.2
+  },
+  "scenario_id": "b0a22a38f4f6",
+  "seed": 0,
+  "world_name": "splicev"
+}

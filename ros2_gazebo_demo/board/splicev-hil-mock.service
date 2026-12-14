@@ -1,0 +1,23 @@
+# Board service with the mock runner (transport, admission and power-window studies).
+# The emulated device interval is the manuscript's array service A = 2.499 ms; results are
+# labelled MOCK/mock and never enter a detector comparison.
+[Unit]
+Description=SPLICE-V HIL board service (mock runner)
+After=network-online.target
+Wants=network-online.target
+Conflicts=splicev-hil-splicev.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/splicev-hil
+Environment=PYTHONPATH=/opt/splicev-hil
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 -m splicev_hil serve --runner mock --port 9900 --mock-service-ms 2.499 \
+    --board-profile @PROFILE@ --log /var/log/splicev-hil-mock.jsonl
+Restart=on-failure
+RestartSec=2
+LimitRTPRIO=99
+LimitMEMLOCK=infinity
+
+[Install]
+WantedBy=multi-user.target

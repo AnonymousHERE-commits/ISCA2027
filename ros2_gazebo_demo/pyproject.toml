@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "splicev-hil"
+version = "0.1.0"
+description = "Hardware-in-the-loop autonomous-vehicle experiments for the SPLICE-V graph-wavelet detector: Gazebo (Ogre2) rendering, ROS 2, and the Versal VE2302 board service"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Anonymous Author(s)" }]
+dependencies = ["numpy>=1.21"]
+
+[project.optional-dependencies]
+# Workstation extras.  The board (VE2302 PetaLinux) needs only numpy (and pyxrt for
+# hardware runs); nothing here is required there.
+yaml = ["pyyaml>=5.4"]
+viz = ["opencv-python-headless>=4.5", "matplotlib>=3.5", "pillow>=9"]
+coco = ["pycocotools>=2.0.6"]
+dpub = ["ultralytics>=8.3"]
+test = ["pytest>=7", "pyyaml>=5.4", "matplotlib>=3.5", "pillow>=9"]
+
+[project.scripts]
+splicev-hil = "splicev_hil.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "ros2_ws/src/splicev_hil" }
+
+[tool.setuptools.packages.find]
+where = ["ros2_ws/src/splicev_hil"]
+include = ["splicev_hil*"]
+
+[tool.pytest.ini_options]
+testpaths = [
+    "ros2_ws/src/splicev_hil/test",
+    "ros2_ws/src/splicev_perception/test",
+    "ros2_ws/src/splicev_control/test",
+    "ros2_ws/src/splicev_evaluation/test",
+    "ros2_ws/src/splicev_bringup/test",
+    "examples",
+]
+addopts = "-ra"
+markers = [
+    "splicev_repo: needs a checkout of the SPLICE-V implementation (env SPLICEV_REPO)",
+    "slow: longer closed-loop studies",
+    "smoke: every example runs in quick mode and writes its figure",
+]

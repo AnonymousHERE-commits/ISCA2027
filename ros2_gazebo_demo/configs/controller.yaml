@@ -1,0 +1,32 @@
+# The fixed controller: identical for every detector comparator (splicev_hil.control).
+longitudinal:
+  a_accel: 1.5
+  a_trigger: 2.0
+  ttc_trigger: 2.5
+  a_min_brake: 3.0
+  a_max: 8.0
+  jerk_max: 30.0
+  d_margin: 2.0
+  v_stop: 0.15
+  hold_distance_m: 25.0
+  hold_after_clear_s: 1.0
+  max_obs_age_s: 0.25
+  fault_limit: 3
+  degraded_policy: stop
+  a_mrm: 3.0
+hazard:
+  classes: [0, 1]
+  min_score: 0.35
+  min_box_height_px: 8.0
+  corridor_half_width_m: 1.6
+  horizon_m: 70.0
+  confirm_k: 2
+  confirm_n: 3
+  predict_crossing: true
+  max_track_age_s: 0.35
+lateral:
+  lookahead_min_m: 5.0
+  lookahead_gain_s: 0.8
+  wheelbase_m: 2.7
+  max_steer_rad: 0.5
+control_rate_hz: 50.0

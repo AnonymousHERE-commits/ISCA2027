@@ -34,6 +34,12 @@ The application has several timing domains: simulation time, camera publication,
 
 For an experiment using this integration, record the backend and model identity, image size and preprocessing, frame/timestamp association, requested and completed rates, drop policy and timed boundary alongside the board release. The demonstration shows visual integration; quantitative performance belongs to a run with that information recorded.
 
+## Run the demonstration with your board
+
+The application's complete software is in [ros2_gazebo_demo/](../ros2_gazebo_demo/README.md): the Gazebo Harmonic worlds and systems rendered by Ogre2, the ROS 2 Jazzy nodes, the board service and the tool that exports a release, assembles the board's Python runtime, deploys both over SSH and checks the board's detections box for box against the workstation. With a Versal board connected to the workstation, its guide reproduces this capture.
+
+The capture's release, `graph-wavelet-320x192`, was exported from a checkpoint file with the same bytes as the published `yolo26n.pt` (SHA-256 `9b09cc8b…a8ad4fef`); the guide exports the same network and weights as `yolo26n-320x192`, so the reproduced overlay reads `board-yolo26n-320x192`. `SOFTWARE/Dpub` is ONNX Runtime on the board's Cortex-A72 cores.
+
 ## Playback
 
 The README embeds the **entire 8.7-second recording** as an infinitely looping animated preview. The MP4 is a higher-resolution H.264 rendition with ordinary video playback controls. The original WebM is also included.

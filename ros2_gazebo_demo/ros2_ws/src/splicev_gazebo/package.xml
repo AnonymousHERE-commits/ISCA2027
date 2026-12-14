@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>splicev_gazebo</name>
+  <version>0.1.0</version>
+  <description>
+    Gazebo Harmonic assets of the SPLICE-V vehicle experiment: the Ogre2 GUI layout (3-D scene
+    with perception markers, the detector overlay and the raw camera side by side) and example
+    scenario bundles produced by the scenario generator.
+  </description>
+  <maintainer email="anonymous@example.com">Anonymous Author(s)</maintainer>
+  <license>Proprietary</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>gz_sim_vendor</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

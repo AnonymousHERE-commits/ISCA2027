@@ -1,0 +1,7 @@
+# YOLO26-S int8 on the same array (Table 3 "YOLO26-S int8, same array"; model version
+# native-int8).  Board side: serve --runner splicev-native --release <native release.json>
+type: remote
+host: 10.161.0.15
+port: 9901
+result_timeout_s: 0.5
+frame_crc: false

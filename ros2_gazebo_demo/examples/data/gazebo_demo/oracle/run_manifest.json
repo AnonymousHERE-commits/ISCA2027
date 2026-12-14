@@ -1,0 +1,57 @@
+{
+  "cameras": [
+    "front"
+  ],
+  "clock": "host",
+  "comparator": {
+    "identity": {
+      "backend": "oracle",
+      "comparator": "oracle-perfect",
+      "emulate_wallclock": false,
+      "kind": "ORACLE",
+      "model_version": "oracle",
+      "note": "synthetic detector derived from ground truth; not a detector result",
+      "profile": {
+        "a": 50.0,
+        "b_vis": 0.0,
+        "box_sigma_frac": 0.0,
+        "c_logh": 0.0,
+        "fp_per_frame": 0.0,
+        "min_visible_px": 10.0,
+        "min_visible_ratio": 0.1,
+        "name": "perfect",
+        "report": "visible",
+        "score_mean": 0.9,
+        "score_spread": 0.05,
+        "service_jitter_ms": 0.0,
+        "service_ms": 0.0
+      },
+      "seed": 0
+    },
+    "kind": "ORACLE",
+    "model_version": "oracle",
+    "name": "oracle-perfect"
+  },
+  "counts": {
+    "control": 820,
+    "ego": 1640,
+    "events": 4,
+    "frames": 493,
+    "pedestrians": 6560,
+    "snapshots": 255,
+    "truth": 493
+  },
+  "created_utc": "2026-11-18T16:41:02Z",
+  "family": "occluded_crossing",
+  "host": "99a3b935161d",
+  "latency_mode": "deployment",
+  "mode": "gazebo-lockstep",
+  "notes": "",
+  "numpy": "1.26.4",
+  "pid": 11492,
+  "python": "3.12.3",
+  "repo_commit": null,
+  "run_id": "oracle",
+  "scenario_id": "15d61c55bb73",
+  "splicev_hil": "0.1.0"
+}

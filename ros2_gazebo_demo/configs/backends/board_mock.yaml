@@ -1,0 +1,9 @@
+# The board service with its mock runner (transport and admission studies before the
+# SPLICE-V full-frame runtime exists).  Start on the board:
+#   python3 -m splicev_hil serve --runner mock --mock-service-ms 2.499 --board-profile configs/boards/te0950.yaml
+type: remote
+host: 10.161.0.15        # the earlier project's board address; verify it
+port: 9900
+result_timeout_s: 0.5
+frame_crc: false
+max_queue_ms: 0

@@ -1,0 +1,49 @@
+{
+  "cameras": [
+    "front"
+  ],
+  "clock": "host",
+  "comparator": {
+    "identity": {
+      "backend": "ultralytics",
+      "classes": null,
+      "comparator": "dpub-yolo26s-cpu",
+      "conf": 0.05,
+      "cuda": null,
+      "device": "cpu",
+      "half": false,
+      "imgsz": 640,
+      "kind": "SOFTWARE",
+      "max_det": 300,
+      "model_version": "Dpub",
+      "torch": "2.15.0+cpu",
+      "ultralytics": "8.4.215",
+      "weights": "yolo26s.pt"
+    },
+    "kind": "SOFTWARE",
+    "model_version": "Dpub",
+    "name": "dpub-yolo26s-cpu"
+  },
+  "counts": {
+    "control": 820,
+    "ego": 1640,
+    "events": 4,
+    "frames": 493,
+    "pedestrians": 6560,
+    "snapshots": 170,
+    "truth": 492
+  },
+  "created_utc": "2026-11-18T16:50:45Z",
+  "family": "occluded_crossing",
+  "host": "99a3b935161d",
+  "latency_mode": "declared",
+  "mode": "gazebo-lockstep",
+  "notes": "",
+  "numpy": "1.26.4",
+  "pid": 11681,
+  "python": "3.12.3",
+  "repo_commit": null,
+  "run_id": "dpub",
+  "scenario_id": "15d61c55bb73",
+  "splicev_hil": "0.1.0"
+}

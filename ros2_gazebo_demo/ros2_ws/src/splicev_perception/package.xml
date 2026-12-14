@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>splicev_perception</name>
+  <version>0.1.0</version>
+  <description>Perception node of the SPLICE-V vehicle experiment: camera frames to detector backends (mock, oracle, Dpub, DFP32, VE2302 board), detections, timing, health and the Gazebo overlay.</description>
+  <maintainer email="anonymous@example.com">Anonymous Author(s)</maintainer>
+  <license>Proprietary</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>vision_msgs</exec_depend>
+  <exec_depend>splicev_interfaces</exec_depend>
+  <exec_depend>splicev_hil</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

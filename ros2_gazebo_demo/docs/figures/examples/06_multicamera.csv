@@ -1,0 +1,33 @@
+case,cameras,worst_ms
+"device, aligned",1,2.499
+"device, aligned",2,4.998
+"device, aligned",3,7.497
+"device, aligned",4,9.996
+"device, aligned",5,12.495
+"device, aligned",6,14.994
+"device, aligned",7,17.493
+"device, aligned",8,19.992
+"device, aligned",9,22.491
+"device, aligned",10,24.99
+"device, aligned",11,27.489
+"device, aligned",12,29.988
+"device, aligned",13,32.487
+"device, staggered",1,2.499
+"device, staggered",2,2.499
+"device, staggered",3,2.499
+"device, staggered",4,2.499
+"device, staggered",5,2.499
+"device, staggered",6,2.499
+"device, staggered",7,2.499
+"device, staggered",8,2.499
+"device, staggered",9,2.499
+"device, staggered",10,2.499
+"device, staggered",11,2.499
+"device, staggered",12,2.499
+"device, staggered",13,2.499
+"+ 1 GbE uplink, aligned",1,12.3294
+"+ 1 GbE uplink, aligned",2,22.1598
+"+ 1 GbE uplink, aligned",3,31.9902
+"+ 1 GbE uplink, staggered",1,12.3294
+"+ 1 GbE uplink, staggered",2,12.3294
+"+ 1 GbE uplink, staggered",3,12.3294

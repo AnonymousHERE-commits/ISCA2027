@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Run outputs (keep the folders, not the data)
+runs/*
+!runs/.gitkeep
+generated_worlds/*
+!generated_worlds/.gitkeep
+evidence/*
+!evidence/.gitkeep
+rosbags/
+# YOLO26 releases, board runtime, probe reports; backend files with the board's address (scripts/versal.py)
+releases/
+configs/backends/local/
+
+# Large artifacts never committed: checkpoints, weights (weights fetch downloads them, see
+# weights/README.md), xclbins, images
+*.pt
+*.pth
+*.onnx
+*.xclbin
+*.xsa
+*.xpfm
+*.pdi
+BOOT.BIN
+*.mcap
+*.db3
+weights/**/*.part
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

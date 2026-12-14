@@ -1,0 +1,26 @@
+# Board service with the SPLICE-V runner (model version H).  Refuses to start until the
+# implementation provides splicev_ps.frame (gate G10) and a deployable release.json.
+# Edit SPLICEV_REPO and SPLICEV_RELEASE (or use a drop-in: systemctl edit splicev-hil-splicev).
+[Unit]
+Description=SPLICE-V HIL board service (SPLICE-V runner, H)
+After=network-online.target
+Wants=network-online.target
+Conflicts=splicev-hil-mock.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/splicev-hil
+Environment=PYTHONPATH=/opt/splicev-hil
+Environment=PYTHONUNBUFFERED=1
+Environment=SPLICEV_REPO=/opt/splicev
+Environment=SPLICEV_RELEASE=/opt/splicev/release/release.json
+ExecStart=/bin/sh -c 'exec /usr/bin/python3 -m splicev_hil serve --runner splicev --port 9900 \
+    --splicev-repo "$SPLICEV_REPO" --release "$SPLICEV_RELEASE" --board-profile @PROFILE@ \
+    --log /var/log/splicev-hil-splicev.jsonl'
+Restart=on-failure
+RestartSec=5
+LimitRTPRIO=99
+LimitMEMLOCK=infinity
+
+[Install]
+WantedBy=multi-user.target

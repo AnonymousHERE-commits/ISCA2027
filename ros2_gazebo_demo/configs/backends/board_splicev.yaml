@@ -1,0 +1,9 @@
+# SPLICE-V (e) on the VE2302 (model version H).  Board side:
+#   python3 -m splicev_hil serve --runner splicev --splicev-repo ~/splicev --release <release.json> \
+#       --board-profile configs/boards/te0950.yaml --rail-map configs/boards/te0950_rails.json
+type: remote
+host: 10.161.0.15
+port: 9900
+result_timeout_s: 0.5
+frame_crc: false
+max_queue_ms: 0

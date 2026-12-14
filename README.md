@@ -37,6 +37,8 @@ The recording shows a simulated vehicle scene in Gazebo, a camera view and a cha
 
 ![Conceptual ROS 2 / Gazebo and Versal demonstration dataflow](docs/figures/ros2-gazebo-pipeline.svg)
 
+**Run it with your own board:** [ros2_gazebo_demo/](ros2_gazebo_demo/README.md) holds the complete ROS 2 / Gazebo / Ogre2 software of this demonstration (Gazebo worlds and systems, ROS 2 nodes, the board service and its deployment tool) and the commands that reproduce the recording with a Versal board connected to the workstation.
+
 The preview contains the full supplied recording, with no inserted detections or scene changes. GitHub displays it as an animated image; playback respects each viewer's motion settings. The MP4 preserves a higher-resolution version with playback controls.
 
 ## Results at a glance
@@ -84,6 +86,7 @@ The committed development manifest and synthetic fixtures make the host workflow
 |---|---|---|
 | Method and results | [Paper](paper/README.md), [architecture](docs/ARCHITECTURE.md), [results](docs/RESULTS.md) | Anonymous manuscript, sourced metrics, derivations and figures. |
 | Demonstration | [Demo guide](docs/DEMONSTRATION.md), [media](docs/media/README.md) | Full recording, looping preview, poster and conversion provenance. |
+| ROS 2 / Gazebo software | [ros2_gazebo_demo/](ros2_gazebo_demo/README.md) | Gazebo Harmonic worlds and systems (Ogre2), ROS 2 Jazzy nodes, the board service and deployment tool that reproduce the demonstration with a Versal board. |
 | Detector | [detector/](detector/README.md) | Model, seven readout arms, training, calibration, QAT, evaluation and export. |
 | Arithmetic contract | [contracts/](contracts/README.md), [generated/](generated/DECISIONS.md) | Versioned manifests, generated constants and packet ABI. |
 | Integer reference | [reference/splicev_ref/](reference/splicev_ref/) | Executable operations, exact oracles, packet builders and vertical slice. |
