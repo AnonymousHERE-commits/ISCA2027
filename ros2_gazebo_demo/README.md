@@ -7,13 +7,13 @@ This folder holds the software of the recorded demonstration. A Gazebo Harmonic 
 by Ogre2 supplies camera frames and exact ground truth; ROS 2 Jazzy carries every frame over
 Ethernet to a Versal board; the board service runs the detector there and returns the
 detections; one fixed controller drives the simulated vehicle from them. With a Versal board on
-the network, the commands below reproduce the recording on another workstation: the Gazebo
+the network, the commands below run the recorded application on another workstation: the Gazebo
 window, the camera view, the detection overlay with the board's route and timing labels, and one
 marker column per tracked pedestrian.
 
 [![The recorded demonstration](../docs/media/ros2-gazebo-versal-demo.gif)](../docs/media/ros2-gazebo-versal-demo.mp4)
 
-## Reproduce the recording with your board
+## Run the demonstration with your board
 
 | | |
 |---|---|
@@ -40,8 +40,8 @@ PY=~/venvs/splicev/bin/python
 # 3. what the board offers (OS, CPU, glibc, Python)
 $PY scripts/versal.py probe $BOARD
 
-# 4. the recording's board release: YOLO26-N on the road band (frame rows 64-416, model input
-#    320x192), checked against Ultralytics on Gazebo frames
+# 4. a board release on the road band (frame rows 64-416, model input 320x192), here from the
+#    published YOLO26-N weights, checked against Ultralytics on Gazebo frames
 $PY scripts/versal.py export --model n --imgsz 320 --band 64:416       # -> releases/yolo26n-320x192
 
 # 5. the board's Python (CPython for aarch64 + numpy, onnxruntime, pyyaml), assembled here once
@@ -64,9 +64,9 @@ backend (`board-yolo26n-320x192`), the route (`SOFTWARE/Dpub`), the device and h
 age of the detections on the simulation clock. The episode runs 23.7 s of simulated time; its
 last log line gives the pace (`sim_per_wall`) and the board's round trip
 (`detector_round_trip_ms`), and `runs/showcase/<date-time>/contact_sheet.jpg` collects the
-overlays. `keep_open:=true` leaves Gazebo open after the episode; Ctrl-C ends it. Measured on the
-recording's TE0950 (ONNX Runtime 1.32.0 on the two Cortex-A72 cores): about 150 ms per frame on
-the board, a round trip of about 196 ms, and the episode at 0.455 × real time.
+overlays. `keep_open:=true` leaves Gazebo open after the episode; Ctrl-C ends it. Measured on a
+TE0950 with a 320×192 road-band release (ONNX Runtime 1.32.0 on the two Cortex-A72 cores): about
+150 ms per frame on the board, a round trip of about 196 ms, and the episode at 0.455 × real time.
 
 Other boards: `deploy --profile tria_ve2302.yaml`, or a profile of your own in `configs/boards/`
 (it names the board and its power rails). Other worlds: `scripts/showcase.sh <backend file>
@@ -74,15 +74,13 @@ crowd_intertwined` (or any folder of `ros2_ws/src/splicev_gazebo/worlds/examples
 the speed of simulated time: add `--video` after the backend file. Problems and their causes:
 [board guide](versal/README.md#if-something-does-not-work) and [runbook](docs/10_runbook.md).
 
-**Which detector the recording shows.** The overlay of the recording names its release
-`board-graph-wavelet-320x192`. That release was exported from a checkpoint file with the same
-bytes as the published `yolo26n.pt` (SHA-256 `9b09cc8b…a8ad4fef`), so `yolo26n-320x192` above is
-the same network and weights under its own name. The route `SOFTWARE/Dpub` is ONNX Runtime on the
-board's Cortex-A72 cores. SPLICE-V's graph-wavelet detector does not take this route: its neck
-runs integer-reference steps on the CPU inside the forward pass, so it does not form one ONNX
-graph. It runs on a workstation GPU with an image-trained checkpoint
-(`configs/backends/splice_dfp32.yaml`) and, on the board, as the SPLICE-V hardware design of this
-artifact ([board guide, stage C](versal/README.md#stage-c-splice-v)).
+**The recording's release.** The overlay of the recording names its release
+`board-graph-wavelet-320x192`: the graph-wavelet checkpoint `weights/splice/Graph-Wavelet.pt`,
+exported with `$PY scripts/versal.py export --weights weights/splice/Graph-Wavelet.pt --imgsz 320
+--band 64:416` and deployed as above. That checkpoint is not part of this artifact, so step 4
+builds the release from the published YOLO26-N weights (`yolo26n-320x192`, overlay
+`board-yolo26n-320x192`); with the checkpoint in `weights/splice/`, the same commands give the
+recording's release. The route `SOFTWARE/Dpub` is ONNX Runtime on the board's Cortex-A72 cores.
 
 ## The idea in one picture
 

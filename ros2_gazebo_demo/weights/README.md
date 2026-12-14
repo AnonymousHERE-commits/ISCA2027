@@ -8,7 +8,7 @@ demonstration folder, checks the SHA-256 against the manifest, and the run manif
 (`weights_sha256`), so every run names the exact file that produced it.
 
 ```bash
-PYTHONPATH=ros2_ws/src/splicev_hil python3 -m splicev_hil weights fetch --name yolo26n   # the recorded demonstration's model
+PYTHONPATH=ros2_ws/src/splicev_hil python3 -m splicev_hil weights fetch --name yolo26n   # the board release of the guide
 PYTHONPATH=ros2_ws/src/splicev_hil python3 -m splicev_hil weights fetch                  # every listed file
 PYTHONPATH=ros2_ws/src/splicev_hil python3 -m splicev_hil weights check
 ```
@@ -21,7 +21,7 @@ content matches the manifest, `missing` when the file is not there yet (run `wei
 
 | file | model | bytes | SHA-256 |
 |---|---|---:|---|
-| `yolo26/yolo26n.pt` | YOLO26-N (the board release of the recorded demonstration) | 5 544 453 | `9b09cc8b…a8ad4fef` |
+| `yolo26/yolo26n.pt` | YOLO26-N (the guide's board release) | 5 544 453 | `9b09cc8b…a8ad4fef` |
 | `yolo26/yolo26s.pt` | YOLO26-S (the **Dpub** baseline) | 20 422 725 | `646f8bc3…db384a1b` |
 | `yolo26/yolo26m.pt` | YOLO26-M | 44 255 705 | `401cea9a…0745d0b7` |
 | `yolo26/yolo26l.pt` | YOLO26-L | 53 211 173 | `9fe3c544…6b32db26` |
