@@ -1,0 +1,61 @@
+{
+  "schema": "splicev-host-verification/1",
+  "date": "2026-11-22",
+  "scope": "CPU/reference and emulated integration checks; no AMD-tool or board measurement in this run",
+  "base_commit": "874954a1f0c9ce154a92c07131bbb4ef8d7e4d87",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "g++": "14.2.0",
+    "torch": "not installed; existing NumPy forward-test shim"
+  },
+  "checks": [
+    {
+      "command": "make check-generated",
+      "status": "PASS"
+    },
+    {
+      "command": "make test",
+      "status": "PASS",
+      "tests": 146,
+      "failures": 0,
+      "skipped": 0,
+      "elapsed_seconds": 202.175
+    },
+    {
+      "command": "make host-cpp",
+      "status": "PASS",
+      "detail": "PL cores/kernel tops, scalar AIE dispatcher, nine worker-class/suite graph combinations and smoke graph; no mismatches"
+    },
+    {
+      "command": "make emulate",
+      "status": "PASS",
+      "detail": "G02, G05, G06, G07 emulated applications; no mismatches"
+    },
+    {
+      "command": "make audit",
+      "status": "PASS",
+      "checks": 100,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "make audit-contract",
+      "status": "PASS",
+      "reproduced": 49,
+      "consistent": 3,
+      "different": 0,
+      "historical_open": 3
+    }
+  ],
+  "changed_runtime_and_test_sources_sha256": {
+    "detector/hpc/run_splicev.sh": "ebd647006c53fb4aa55fe2398d2968f282cf8d649c9693c41e44bc17105f841f",
+    "detector/hpc/run_splicev_gh200.py": "01c2eebb44638bb3283e2887979608e7e4345fa39c3e9e237bd127c2cb160c19",
+    "detector/hpc/download_datasets.sh": "905d82af574dac84e5631265c616999e944bd94f89cfd021826b1c5f8e121ada",
+    "tests/mock_slurm/mock_slurm.py": "c367d3c88e6b9965efb77c650db06e6fb8b67b4bf674be4cc37439fc7a9a2087",
+    "tests/test_hpc_suite.py": "adb0ebd2539f5607fec5584482ac52c1e0a7902bc41425bce54ebe1ea5242e96",
+    "tools/preflight.py": "dab6339f796742aca63a564c3b7ab0a0c5f8b7db4bcba052d7d429b23b6ad0a4"
+  },
+  "note": "Recorded against an earlier history of this repository, since consolidated into one commit; the runner was later renamed to run_splicev_gh200.py. The hashes are those of the files as verified on 2026-11-22."
+}

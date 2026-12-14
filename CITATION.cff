@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the anonymous SPLICE-V manuscript supplied in paper/SPLICE-V.pdf."
+title: "SPLICE-V: A Representation-Guided Architecture for Graph-Wavelet Object Detection on Versal"
+authors:
+  - name: "Anonymous Author(s)"
+type: software
+repository-code: "https://github.com/AnonymousHERE-commits/ISCA2027"
+url: "https://github.com/AnonymousHERE-commits/ISCA2027"

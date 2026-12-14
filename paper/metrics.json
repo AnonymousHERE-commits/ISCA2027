@@ -1,0 +1,1133 @@
+{
+  "schema_version": 1,
+  "source": {
+    "title": "SPLICE-V: A Representation-Guided Architecture for Graph-Wavelet Object Detection on Versal",
+    "filename": "SPLICE-V.pdf",
+    "repository_document": "paper/SPLICE-V.pdf",
+    "sha256": "1ad69f880b982a27ab2bf7f97ab85385bc703ef7cad57afeb391068ccb7816bc",
+    "pages": 12,
+    "metadata_creation_date": "2026-11-17T10:33:35Z",
+    "review_scope": "Transcribed manuscript values with page/table provenance; these are not new hardware, timing, power or accuracy measurements."
+  },
+  "platform": {
+    "device": "AMD Versal AI Edge VE2302",
+    "board_reported": "Tria VE2302 SOM",
+    "toolchain_reported": "Vitis 2025.2",
+    "aie_ml_tiles": 34,
+    "aie_array_shape": [
+      17,
+      2
+    ],
+    "aie_ghz": 1,
+    "pl_mhz": 300,
+    "memory_tiles": 17,
+    "memory_tile_kib": 512,
+    "memory_tiles_capacity_bytes": 8912896,
+    "accelerator_xram_mib": 4,
+    "source": {
+      "page": [
+        4,
+        5,
+        9
+      ],
+      "section": [
+        3,
+        4
+      ]
+    }
+  },
+  "benchmark_boundary": {
+    "input_side": 640,
+    "batch": 1,
+    "boundary": "Preprocessed input in DDR to decoded candidates in DDR",
+    "scope": "Detector execution; ROS 2 transport, Gazebo rendering, camera capture and GUI frame time are not included by this boundary.",
+    "skip_in_primary_comparison": false,
+    "source": {
+      "page": [
+        6,
+        9
+      ],
+      "table": 3,
+      "section": 3
+    }
+  },
+  "performance": [
+    {
+      "id": "native",
+      "label": "YOLO26-S int8, same array",
+      "cap_ms": 2.515,
+      "crowdhuman_p50_ms": 2.515,
+      "coco_p50_ms": 2.515,
+      "crowdhuman_p99_ms": 2.515,
+      "coco_p99_ms": 2.515,
+      "knee_fps": 402.9,
+      "energy_30fps_mj": 253.78,
+      "energy_270fps_mj": 46.38,
+      "edp_mj_ms": 116.6,
+      "coco_ap": 47.5,
+      "crowdhuman_mr_minus_2": 44.3,
+      "ap_per_mj": 1.024,
+      "resident_memory_mb": 4.13,
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "paper_kind": "board",
+      "timing_provenance": "Author-reported M5/M6 board results at nominal s=1; not measured anew in this repository review.",
+      "energy_provenance": "Paper operating-point energy accounting from per-bitstream idle and busy power; M5/M6.",
+      "quality_provenance": "Integer-reference evaluation M4 with deployed arithmetic, not separate board accuracy measurement.",
+      "edp_provenance": "Calculated by paper from cap latency and energy at 270 frames/s."
+    },
+    {
+      "id": "L0",
+      "label": "Conventional L0 (a)",
+      "cap_ms": 3.365,
+      "crowdhuman_p50_ms": 2.917,
+      "coco_p50_ms": 2.88,
+      "crowdhuman_p99_ms": 3.104,
+      "coco_p99_ms": 2.959,
+      "knee_fps": 300.1,
+      "energy_30fps_mj": 257.16,
+      "energy_270fps_mj": 49.76,
+      "edp_mj_ms": 167.4,
+      "coco_ap": 49.44,
+      "crowdhuman_mr_minus_2": 37.01,
+      "ap_per_mj": 0.994,
+      "resident_memory_mb": 7.38,
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "paper_kind": "board",
+      "timing_provenance": "Author-reported M5/M6 board results at nominal s=1; not measured anew in this repository review.",
+      "energy_provenance": "Paper operating-point energy accounting from per-bitstream idle and busy power; M5/M6.",
+      "quality_provenance": "Integer-reference evaluation M4 with deployed arithmetic, not separate board accuracy measurement.",
+      "edp_provenance": "Calculated by paper from cap latency and energy at 270 frames/s."
+    },
+    {
+      "id": "L1",
+      "label": "L1: top-down path under linkage",
+      "cap_ms": 3.18,
+      "crowdhuman_p50_ms": 2.864,
+      "coco_p50_ms": 2.827,
+      "crowdhuman_p99_ms": 3.051,
+      "coco_p99_ms": 2.907,
+      "knee_fps": 317.7,
+      "energy_30fps_mj": 257.16,
+      "energy_270fps_mj": 49.76,
+      "edp_mj_ms": 158.2,
+      "coco_ap": 49.44,
+      "crowdhuman_mr_minus_2": 37.01,
+      "ap_per_mj": 0.994,
+      "resident_memory_mb": 7.38,
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "paper_kind": "board",
+      "timing_provenance": "Author-reported M5/M6 board results at nominal s=1; not measured anew in this repository review.",
+      "energy_provenance": "Paper operating-point energy accounting from per-bitstream idle and busy power; M5/M6.",
+      "quality_provenance": "Integer-reference evaluation M4 with deployed arithmetic, not separate board accuracy measurement.",
+      "edp_provenance": "Calculated by paper from cap latency and energy at 270 frames/s."
+    },
+    {
+      "id": "L2",
+      "label": "L2: partition tuples",
+      "cap_ms": 2.895,
+      "crowdhuman_p50_ms": 2.579,
+      "coco_p50_ms": 2.543,
+      "crowdhuman_p99_ms": 2.767,
+      "coco_p99_ms": 2.622,
+      "knee_fps": 349.3,
+      "energy_30fps_mj": 254.89,
+      "energy_270fps_mj": 47.48,
+      "edp_mj_ms": 137.5,
+      "coco_ap": 49.44,
+      "crowdhuman_mr_minus_2": 37.01,
+      "ap_per_mj": 1.041,
+      "resident_memory_mb": 7.38,
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "paper_kind": "board",
+      "timing_provenance": "Author-reported M5/M6 board results at nominal s=1; not measured anew in this repository review.",
+      "energy_provenance": "Paper operating-point energy accounting from per-bitstream idle and busy power; M5/M6.",
+      "quality_provenance": "Integer-reference evaluation M4 with deployed arithmetic, not separate board accuracy measurement.",
+      "edp_provenance": "Calculated by paper from cap latency and energy at 270 frames/s."
+    },
+    {
+      "id": "L2i",
+      "label": "L2i*: AIE products, interleaved",
+      "cap_ms": 2.859,
+      "crowdhuman_p50_ms": 2.602,
+      "coco_p50_ms": 2.584,
+      "crowdhuman_p99_ms": 2.706,
+      "coco_p99_ms": 2.625,
+      "knee_fps": 404.2,
+      "energy_30fps_mj": 254.22,
+      "energy_270fps_mj": 46.82,
+      "edp_mj_ms": 133.9,
+      "coco_ap": 49.44,
+      "crowdhuman_mr_minus_2": 37.01,
+      "ap_per_mj": 1.056,
+      "resident_memory_mb": 8.54,
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "paper_kind": "board",
+      "timing_provenance": "Author-reported M5/M6 board results at nominal s=1; not measured anew in this repository review.",
+      "energy_provenance": "Paper operating-point energy accounting from per-bitstream idle and busy power; M5/M6.",
+      "quality_provenance": "Integer-reference evaluation M4 with deployed arithmetic, not separate board accuracy measurement.",
+      "edp_provenance": "Calculated by paper from cap latency and energy at 270 frames/s."
+    },
+    {
+      "id": "matched",
+      "label": "Matched heads (a prime), interleaved",
+      "cap_ms": 2.828,
+      "crowdhuman_p50_ms": 2.634,
+      "coco_p50_ms": 2.583,
+      "crowdhuman_p99_ms": 2.828,
+      "coco_p99_ms": 2.69,
+      "knee_fps": 401.3,
+      "energy_30fps_mj": 254.37,
+      "energy_270fps_mj": 46.96,
+      "edp_mj_ms": 132.8,
+      "coco_ap": 49.44,
+      "crowdhuman_mr_minus_2": 36.81,
+      "ap_per_mj": 1.053,
+      "resident_memory_mb": 8.61,
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "paper_kind": "board",
+      "timing_provenance": "Author-reported M5/M6 board results at nominal s=1; not measured anew in this repository review.",
+      "energy_provenance": "Paper operating-point energy accounting from per-bitstream idle and busy power; M5/M6.",
+      "quality_provenance": "Integer-reference evaluation M4 with deployed arithmetic, not separate board accuracy measurement.",
+      "edp_provenance": "Calculated by paper from cap latency and energy at 270 frames/s.",
+      "isolated_memory_mb": 7.45
+    },
+    {
+      "id": "split",
+      "label": "SPLICE-V, split readout (e)",
+      "cap_ms": 2.532,
+      "crowdhuman_p50_ms": 2.516,
+      "coco_p50_ms": 2.511,
+      "crowdhuman_p99_ms": 2.532,
+      "coco_p99_ms": 2.52,
+      "knee_fps": 400.2,
+      "energy_30fps_mj": 254.43,
+      "energy_270fps_mj": 47.02,
+      "edp_mj_ms": 119.0,
+      "coco_ap": 49.44,
+      "crowdhuman_mr_minus_2": 36.91,
+      "ap_per_mj": 1.051,
+      "resident_memory_mb": 7.445,
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "paper_kind": "board",
+      "timing_provenance": "Author-reported M5/M6 board results at nominal s=1; not measured anew in this repository review.",
+      "energy_provenance": "Paper operating-point energy accounting from per-bitstream idle and busy power; M5/M6.",
+      "quality_provenance": "Integer-reference evaluation M4 with deployed arithmetic, not separate board accuracy measurement.",
+      "edp_provenance": "Calculated by paper from cap latency and energy at 270 frames/s.",
+      "resident_memory_source": {
+        "page": 11,
+        "table": 9
+      },
+      "resident_memory_table3_rounded_mb": 7.45
+    }
+  ],
+  "deployment_threshold": {
+    "core_rate_scale": 0.858,
+    "crowdhuman_p50_ms": 2.92,
+    "energy_270fps_mj": 48.9,
+    "target_knee_fps": 344,
+    "added_array_stall_power_w": 4.6,
+    "provenance": "Modeled sensitivity/deployment operating point; distinct from nominal s=1 table and board rows.",
+    "source": {
+      "page": [
+        1,
+        9
+      ],
+      "section": 4,
+      "figure": 5
+    }
+  },
+  "operator_ledger": [
+    {
+      "label": "Convolution",
+      "work": 9031,
+      "work_unit": "million_MACs",
+      "efficiency": 0.499,
+      "model_ms": 2.0793,
+      "paper_share_percent": 83.2,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Neck dense maps",
+      "work": 670,
+      "work_unit": "million_MACs",
+      "efficiency": 0.6,
+      "model_ms": 0.1283,
+      "paper_share_percent": 5.1,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Fragment products",
+      "work": 41.7,
+      "work_unit": "million_MACs",
+      "efficiency": 0.475,
+      "model_ms": 0.0101,
+      "paper_share_percent": 0.4,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Walks (int16)",
+      "work": 53.1,
+      "work_unit": "million_MACs",
+      "efficiency": 0.364,
+      "model_ms": 0.067,
+      "paper_share_percent": 2.7,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Single-step stencils",
+      "work": 38.9,
+      "work_unit": "million_MACs",
+      "efficiency": 0.245,
+      "model_ms": 0.0365,
+      "paper_share_percent": 1.5,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Band/tap vector work",
+      "work": 34.7,
+      "work_unit": "million_vector_or_primitive_instructions",
+      "efficiency": 0.6,
+      "model_ms": 0.0532,
+      "paper_share_percent": 2.1,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Point-wise/pooling",
+      "work": 36.6,
+      "work_unit": "million_vector_or_primitive_instructions",
+      "efficiency": 0.279,
+      "model_ms": 0.0603,
+      "paper_share_percent": 2.4,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Membership",
+      "work": 2.0,
+      "work_unit": "million_vector_or_primitive_instructions",
+      "efficiency": 0.333,
+      "model_ms": 0.0055,
+      "paper_share_percent": 0.2,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Barriers (163 units)",
+      "work": 163,
+      "work_unit": "units",
+      "efficiency": null,
+      "model_ms": 0.04075,
+      "paper_share_percent": 1.6,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Quotient + variation",
+      "work": 5.415,
+      "work_unit": "million_issues_or_primitive_instructions",
+      "efficiency": 0.6,
+      "model_ms": 0.016,
+      "paper_share_percent": 0.6,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Two-pass membership extension",
+      "work": 0.4032,
+      "work_unit": "million_primitive_instructions",
+      "efficiency": 0.333,
+      "model_ms": 0.00111,
+      "paper_share_percent": 0.0,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Extra barriers (4 units)",
+      "work": 4,
+      "work_unit": "units",
+      "efficiency": null,
+      "model_ms": 0.001,
+      "paper_share_percent": 0.0,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    }
+  ],
+  "operator_ledger_10_groups": [
+    {
+      "label": "Convolution",
+      "work": 9031,
+      "work_unit": "million_MACs",
+      "efficiency": 0.499,
+      "model_ms": 2.0793,
+      "paper_share_percent": 83.2,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Neck dense maps",
+      "work": 670,
+      "work_unit": "million_MACs",
+      "efficiency": 0.6,
+      "model_ms": 0.1283,
+      "paper_share_percent": 5.1,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Fragment products",
+      "work": 41.7,
+      "work_unit": "million_MACs",
+      "efficiency": 0.475,
+      "model_ms": 0.0101,
+      "paper_share_percent": 0.4,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Walks (int16)",
+      "work": 53.1,
+      "work_unit": "million_MACs",
+      "efficiency": 0.364,
+      "model_ms": 0.067,
+      "paper_share_percent": 2.7,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Single-step stencils",
+      "work": 38.9,
+      "work_unit": "million_MACs",
+      "efficiency": 0.245,
+      "model_ms": 0.0365,
+      "paper_share_percent": 1.5,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Band/tap vector work",
+      "work": 34.7,
+      "work_unit": "million_vector_or_primitive_instructions",
+      "efficiency": 0.6,
+      "model_ms": 0.0532,
+      "paper_share_percent": 2.1,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Point-wise/pooling",
+      "work": 36.6,
+      "work_unit": "million_vector_or_primitive_instructions",
+      "efficiency": 0.279,
+      "model_ms": 0.0603,
+      "paper_share_percent": 2.4,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    },
+    {
+      "label": "Membership + extension",
+      "model_ms": 0.0066099999999999996,
+      "components": [
+        "Membership",
+        "Two-pass membership extension"
+      ],
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Derived grouping of printed model-time entries."
+    },
+    {
+      "label": "All barriers",
+      "model_ms": 0.04175,
+      "components": [
+        "Barriers (163 units)",
+        "Extra barriers (4 units)"
+      ],
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Derived grouping of printed model-time entries."
+    },
+    {
+      "label": "Quotient + variation",
+      "work": 5.415,
+      "work_unit": "million_issues_or_primitive_instructions",
+      "efficiency": 0.6,
+      "model_ms": 0.016,
+      "paper_share_percent": 0.6,
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "provenance": "Capped-work analytical ledger using M2-calibrated kernel efficiency; not a new measured trace."
+    }
+  ],
+  "ledger_totals": {
+    "reference_array_model_ms": 2.48091,
+    "split_array_model_ms": 2.499,
+    "sum_of_printed_entries_ms": 2.49906,
+    "decode_tail_ms": 0.0325,
+    "derived_cap_ms_from_rounded_array": 2.5315,
+    "paper_cap_ms": 2.532,
+    "source": {
+      "page": [
+        7,
+        11
+      ],
+      "table": 8,
+      "equation": 9
+    },
+    "note": "Small differences arise from printed rounding; manuscript reports differences and ratios before rounding."
+  },
+  "schedule": {
+    "aie_total_ms": 2.499,
+    "top_down_A2a_ms": 0.252,
+    "bottom_up_box_priority_A3a_ms": 0.57,
+    "linkage_TL_ms": 0.16,
+    "linkage_join_J1_ms": 0.185,
+    "exchange_join_J2_ms": 0.357,
+    "decode_tail_J3_ms": 0.0325,
+    "handoff_allowance_ms": 0.0125,
+    "max_unit_ms": 0.05,
+    "priority_unit_ms": 0.003136,
+    "linkage_slack_us": 67,
+    "exchange_slack_us": 213,
+    "exchange_slack_with_extra_unit_us": 163,
+    "nominal_cap_ms": 2.532,
+    "stress_envelope_ms": 2.632,
+    "source": {
+      "page": [
+        6,
+        7,
+        8
+      ],
+      "figure": 4,
+      "equation": 9
+    },
+    "formula": "L1 = A1 + max(A2a,J1) + A2b + max(A3a,J2) + A3b + J3",
+    "note": "PDF does not print every individual A1/A2b/A3b duration; do not invent missing stage durations."
+  },
+  "resources": [
+    {
+      "label": "Total memory tiles",
+      "value": 7.445,
+      "capacity": 8.913,
+      "unit": "MB",
+      "kind": "reported placement",
+      "value_is_upper_bound": false,
+      "fraction_percent": 83.52967575451588,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M1",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "Largest memory-tile load",
+      "value": 0.439,
+      "capacity": 0.524,
+      "unit": "MB",
+      "kind": "reported placement",
+      "value_is_upper_bound": false,
+      "fraction_percent": 83.77862595419846,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M1",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "Matched interleaved memory",
+      "value": 8.61,
+      "capacity": 8.913,
+      "unit": "MB",
+      "kind": "reported placement",
+      "value_is_upper_bound": false,
+      "fraction_percent": 96.60047122181084,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M7",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "Program per AIE worker",
+      "value": 15.6,
+      "capacity": 16,
+      "unit": "KiB",
+      "kind": "budget",
+      "value_is_upper_bound": false,
+      "fraction_percent": 97.5,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M1",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "DSP58 allocation",
+      "value": 104,
+      "capacity": 464,
+      "unit": "slices",
+      "kind": "allocation budget",
+      "value_is_upper_bound": false,
+      "fraction_percent": 22.413793103448278,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M3",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "LUT",
+      "value": 66000,
+      "capacity": 150000,
+      "unit": "LUTs",
+      "kind": "upper-bound budget",
+      "value_is_upper_bound": true,
+      "fraction_percent": 44.0,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M3",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "FF",
+      "value": 94000,
+      "capacity": 300000,
+      "unit": "FFs",
+      "kind": "upper-bound budget",
+      "value_is_upper_bound": true,
+      "fraction_percent": 31.333333333333332,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M3",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "BRAM36",
+      "value": 108,
+      "capacity": 155,
+      "unit": "blocks",
+      "kind": "upper-bound budget",
+      "value_is_upper_bound": true,
+      "fraction_percent": 69.6774193548387,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M3",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "URAM",
+      "value": 46,
+      "capacity": 155,
+      "unit": "blocks",
+      "kind": "upper-bound budget",
+      "value_is_upper_bound": true,
+      "fraction_percent": 29.677419354838708,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M3",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "AIE service at nine cameras",
+      "value": 67.5,
+      "capacity": 100,
+      "unit": "percent of camera period",
+      "kind": "schedule service fraction",
+      "value_is_upper_bound": false,
+      "fraction_percent": 67.5,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M5",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "P5 weight supply",
+      "value": 10.9,
+      "capacity": 20.8,
+      "unit": "B/cycle",
+      "kind": "calculated supply requirement at eta_k=0.5",
+      "value_is_upper_bound": false,
+      "fraction_percent": 52.40384615384615,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M2",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    },
+    {
+      "label": "C2PSA weight supply",
+      "value": 17.1,
+      "capacity": 20.8,
+      "unit": "B/cycle",
+      "kind": "calculated supply requirement at eta_k=0.5",
+      "value_is_upper_bound": false,
+      "fraction_percent": 82.21153846153847,
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "paper_validation_run": "M2",
+      "provenance": "Transcribed from paper resource and timing budget table; do not describe upper bounds as exact implementation utilization."
+    }
+  ],
+  "communication": {
+    "aie_to_pl_kb_per_frame": 478,
+    "pl_to_aie_kb_per_frame": 57,
+    "compact_total_kb_per_frame": 535,
+    "cell_tensor_mb_per_frame": 3.2,
+    "traffic_ratio_derived": 5.981308411214953,
+    "traffic_reduction_percent_derived": 83.28125,
+    "largest_payload_kb": 172,
+    "transfer_allowance_us": 12.5,
+    "pl_streams": 6,
+    "stream_width_bits": 64,
+    "stream_mhz": 400,
+    "aggregate_toward_pl_gb_per_s": 19.2,
+    "source": {
+      "page": [
+        4,
+        6
+      ],
+      "section": 3,
+      "figure": 3
+    },
+    "provenance": "Paper architecture data-volume accounting and interface budgets; not ROS 2 network throughput.",
+    "unit_note": "Paper uses decimal KB/MB for these boundary labels."
+  },
+  "quality": [
+    {
+      "label": "YOLO26-S FP32",
+      "ap": 47.6,
+      "ap75": 51.7,
+      "mr_minus_2": 44.2,
+      "heavy_mr_minus_2": 62.3,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "SPLICE-B (a) FP32",
+      "ap": 49.6,
+      "ap75": 53.9,
+      "mr_minus_2": 36.8,
+      "heavy_mr_minus_2": 51.4,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "(a) gate",
+      "ap": 49.5,
+      "ap75": 53.8,
+      "mr_minus_2": 36.9,
+      "heavy_mr_minus_2": 51.7,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "(a prime) split heads",
+      "ap": 49.6,
+      "ap75": 53.9,
+      "mr_minus_2": 36.6,
+      "heavy_mr_minus_2": 50.9,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "(b) late exact, no forecast",
+      "ap": 49.3,
+      "ap75": 53.5,
+      "mr_minus_2": 37.3,
+      "heavy_mr_minus_2": 52.3,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "(e) forecast + residual",
+      "ap": 49.6,
+      "ap75": 53.9,
+      "mr_minus_2": 36.7,
+      "heavy_mr_minus_2": 51.1,
+      "forecast_relative_error": 0.34,
+      "crossing_share": 0.02,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "(f) forecast only",
+      "ap": 49.4,
+      "ap75": 53.6,
+      "mr_minus_2": 37.5,
+      "heavy_mr_minus_2": 53.2,
+      "forecast_relative_error": 0.34,
+      "crossing_share": 0.02,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "(g) no transport",
+      "ap": 48.9,
+      "ap75": 53.0,
+      "mr_minus_2": 39.4,
+      "heavy_mr_minus_2": 56.0,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "(e) gate FP32",
+      "ap": 49.5,
+      "ap75": 53.8,
+      "mr_minus_2": 36.8,
+      "heavy_mr_minus_2": 51.4,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "(e) gate integer reference",
+      "ap": 49.44,
+      "ap75": 53.72,
+      "mr_minus_2": 36.91,
+      "heavy_mr_minus_2": 51.6,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "YOLO26-S integer reference",
+      "ap": 47.5,
+      "ap75": 51.6,
+      "mr_minus_2": 44.3,
+      "heavy_mr_minus_2": 62.4,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "Equal-array-time local neck",
+      "ap": 47.9,
+      "ap75": 52.0,
+      "mr_minus_2": 43.1,
+      "heavy_mr_minus_2": 60.8,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "No exposure discount",
+      "ap": 49.6,
+      "ap75": 53.9,
+      "mr_minus_2": 36.7,
+      "heavy_mr_minus_2": 51.3,
+      "forecast_relative_error": 0.34,
+      "crossing_share": 0.03,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "Ownership-blind descriptors",
+      "ap": 49.4,
+      "ap75": 53.5,
+      "mr_minus_2": 37.1,
+      "heavy_mr_minus_2": 52.4,
+      "forecast_relative_error": 0.52,
+      "crossing_share": 0.07,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "Int8 low-pass stack",
+      "ap": 49.1,
+      "ap75": 53.3,
+      "mr_minus_2": 37.6,
+      "heavy_mr_minus_2": 52.9,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    },
+    {
+      "label": "Int16 low-pass stack",
+      "ap": 49.45,
+      "ap75": 53.73,
+      "mr_minus_2": 36.9,
+      "heavy_mr_minus_2": 51.6,
+      "forecast_relative_error": null,
+      "crossing_share": null,
+      "source": {
+        "page": 10,
+        "table": 7
+      },
+      "provenance": "Author-reported M4 evaluation; use explicit FP32 or integer label from row; do not infer raw per-seed distribution."
+    }
+  ],
+  "pl_alternatives": [
+    {
+      "dot_slices": 288,
+      "lanes": 64,
+      "dsp58": 392,
+      "exchange_ms": 0.32,
+      "join_ms": 0.345,
+      "slack_us_after_extra_unit": 172,
+      "pl_energy_mj": 1.09,
+      "source": {
+        "page": 7,
+        "table": 2
+      },
+      "provenance": "Analytical design-point estimate"
+    },
+    {
+      "dot_slices": 0,
+      "lanes": 32,
+      "dsp58": 72,
+      "exchange_ms": 0.558,
+      "join_ms": 0.583,
+      "slack_us_after_extra_unit": -63,
+      "pl_energy_mj": 0.491,
+      "source": {
+        "page": 7,
+        "table": 2
+      },
+      "provenance": "Paper PL design-point evaluation with capped-work formulas and terminal certificate; M3."
+    },
+    {
+      "dot_slices": 0,
+      "lanes": 64,
+      "dsp58": 104,
+      "exchange_ms": 0.332,
+      "join_ms": 0.357,
+      "slack_us_after_extra_unit": 163,
+      "pl_energy_mj": 0.487,
+      "source": {
+        "page": 7,
+        "table": 2
+      },
+      "provenance": "Paper PL design-point evaluation with capped-work formulas and terminal certificate; M3."
+    },
+    {
+      "dot_slices": 0,
+      "lanes": 128,
+      "dsp58": 168,
+      "exchange_ms": 0.219,
+      "join_ms": 0.244,
+      "slack_us_after_extra_unit": 276,
+      "pl_energy_mj": 0.607,
+      "source": {
+        "page": 7,
+        "table": 2
+      },
+      "provenance": "Paper PL design-point evaluation with capped-work formulas and terminal certificate; M3."
+    }
+  ],
+  "energy_model": {
+    "idle_w": 7.0,
+    "native_dynamic_mj": 20.45,
+    "split_dynamic_mj": 21.09,
+    "dynamic_difference_mj_unrounded_reported": 0.643,
+    "dynamic_percent_increase_reported": 3.1,
+    "formula": "E_mJ(R) = 1000 * idle_W / R + E_dynamic_mJ",
+    "source": {
+      "page": [
+        9,
+        10,
+        11
+      ],
+      "table": 5,
+      "section": 4,
+      "figure": 5
+    },
+    "note": "Use printed measured-derived dynamic values for illustrative load curves and identify curves as model calculations; retain published total-energy rows for exact table transcription."
+  },
+  "derived_comparisons": {
+    "l0_to_split_latency_reduction_percent": 24.75482912332838,
+    "l0_to_split_knee_increase_percent": 33.35554815061645,
+    "matched_to_split_latency_reduction_ms_reported": 0.297,
+    "matched_to_split_latency_reduction_ms_from_rounded_rows": 0.2959999999999998,
+    "matched_to_split_latency_reduction_percent_reported": 10.5,
+    "nominal_ap_gain_over_native": 1.9399999999999977,
+    "nominal_mr_minus_2_reduction_over_native": 7.390000000000001,
+    "source": {
+      "page": [
+        1,
+        9,
+        10,
+        11
+      ],
+      "table": 3
+    },
+    "note": "Published delta 0.297 ms is computed before rounding; Fig.4 shows296.8 us. Do not call rounded-row difference0.296 a contradiction."
+  },
+  "careful_wording": [
+    "Primary split readout overlaps irregular work with useful work of the same frame. Interleaved matched-head controls use a second resident frame. The abstract also mentions cross-frame lookahead; explain both distinctly.",
+    "Retained int16 detail reconstructs cell features locally; the boundary communicates compact fragment state, memberships and metadata.",
+    "Forecast enters once before nonlinear bottom-up work. Exact residual reaches only class consumer; box head consumes frozen integer detail.",
+    "Certified linkage matches serial completed partition; cap exit is a refinement. Trust residual certifies retained restricted solve, not unrestricted optimum under candidate/iteration truncation.",
+    "Intervals may skip a head block only when no score-qualified candidate can be produced; primary latency/quality comparisons disable skipping.",
+    "Paper resource table contains upper bounds for LUT/FF/BRAM/URAM; use budget/at-most labeling.",
+    "AP/MR for board rows are integer-reference M4 results. Conformance is a distinct reported M5 result.",
+    "Video is a system integration demonstration; it alone does not establish detector accuracy, rail power, 400fps, or a2.532-ms system end-to-end bound."
+  ]
+}

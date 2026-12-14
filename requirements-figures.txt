@@ -1,0 +1,2 @@
+matplotlib>=3.8,<4
+cairosvg>=2.7,<3

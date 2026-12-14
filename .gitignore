@@ -1,0 +1,33 @@
+# build outputs (disposable, roadmap section 4)
+build/
+logs/*
+!logs/.gitkeep
+artifacts/references/vectors/
+artifacts/release/*/
+artifacts/checkpoints/*
+!artifacts/checkpoints/README.md
+
+# tool work directories that may be created next to sources
+Work/
+_x*/
+.Xil/
+*.jou
+*.log
+*.str
+.ipcache/
+x86simulator_output/
+aiesimulator_output/
+.run/
+
+# locally added manuscripts; the anonymous reference is versioned
+paper/*.pdf
+!paper/SPLICE-V.pdf
+
+# Python / native
+__pycache__/
+*.pyc
+ps/native/*.so
+.venv/
+
+# machine-specific inventory stays local unless reviewed for publication
+evidence/preflight/

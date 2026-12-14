@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title desc">
+<title id="title">SPLICE-V representation and split readout</title>
+<desc id="desc">Real-valued fragment decomposition H equals R X and D equals X minus M H. A fragment-constant correction changes the mean while leaving the retained detail unchanged. The deployed integer quotient provides exact reconstruction before requantization. After the bottom-up neck, the late residual changes only class features while boxes consume frozen integer detail.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#586F82"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#007F83"/></marker>
+</defs>
+<rect width="1400" height="1120" fill="white"/>
+<text x="42" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#007F83" text-anchor="start">REPRESENTATION / INTEGER CONTRACT / READOUT</text>
+<text x="42" y="87" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700" fill="#17324D" text-anchor="start">Fragment exchange, local detail</text>
+<text x="42" y="121" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#586F82" text-anchor="start">The representation defines what moves, what stays local and when each consumer can run.</text>
+<rect x="42" y="157" width="1316" height="63" rx="14" fill="#ECF8F6" stroke="#007F83" stroke-width="1.5"/>
+<text x="65" y="197" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#007F83" text-anchor="start">REAL-VALUED DECOMPOSITION</text>
+<text x="635" y="199" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#17324D" text-anchor="start">X = M H + D     ·     H = R X     ·     R M = I</text>
+<rect x="42" y="279" width="278" height="114" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="62" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#007F83" text-anchor="start">Cell features X</text>
+<text x="62" y="337" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#243C52" text-anchor="start">Dense per-cell representation</text>
+<text x="62" y="362" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#243C52" text-anchor="start">M: hard fragment membership</text>
+<rect x="431" y="279" width="388" height="114" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="451" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#007F83" text-anchor="start">Restrict to fragment means</text>
+<text x="451" y="337" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">H = R X</text>
+<text x="451" y="362" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">R: normalized eligibility weights</text>
+<rect x="932" y="279" width="426" height="114" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="952" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#007F83" text-anchor="start">Exchange compact fragment state</text>
+<text x="952" y="337" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">Compute the shared correction ΔH</text>
+<text x="952" y="362" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">No need to transport the retained D</text>
+<path d="M 320 336 L 425 336" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M 819 336 L 926 336" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="399" y="425" width="959" height="192" rx="14" fill="#F5F8FB" stroke="#CBDAE5" stroke-width="1.5"/>
+<text x="421" y="456" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#17324D" text-anchor="start">LOCAL CELL DETAIL</text>
+<rect x="431" y="478" width="388" height="112" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="451" y="509" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#007F83" text-anchor="start">Retain detail D = X − M H</text>
+<text x="451" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">R D = 0 over the reals</text>
+<text x="451" y="561" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">No fragment-constant component</text>
+<rect x="932" y="478" width="404" height="112" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="952" y="509" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#007F83" text-anchor="start">Synthesize the updated features</text>
+<text x="952" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#243C52" text-anchor="start">Xnew = M(H + ΔH) + D</text>
+<text x="952" y="561" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#243C52" text-anchor="start">         = X + M ΔH</text>
+<path d="M 181 393 L 181 534 L 425 534" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M 625 393 L 625 471" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M 1145 393 L 1145 471" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M 819 534 L 926 534" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="860" y="522" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F83" text-anchor="start">D</text>
+<rect x="42" y="649" width="1316" height="151" rx="14" fill="#FFF5E9" stroke="#C96E20" stroke-width="1.5"/>
+<text x="65" y="683" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#C96E20" text-anchor="start">DEPLOYED INTEGER QUOTIENT</text>
+<text x="65" y="724" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#17324D" text-anchor="start">Ĥf = floor((2 Sf + Wf) / (2 Wf))</text>
+<text x="697" y="724" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#17324D" text-anchor="start">D̂ = X − M Ĥ     ·     X = M Ĥ + D̂</text>
+<text x="65" y="759" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">Sf = sum of weighted integer features; Wf = sum of positive weights. Detail stays int16 until head requantization.</text>
+<text x="65" y="785" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">Exact before requantization; integer shifts preserve D̂ at fixed membership, weights and scale, with no overflow.</text>
+<text x="42" y="843" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#17324D" text-anchor="start">AFTER THE BOTTOM-UP NECK: SPLIT THE CONSUMERS</text>
+<rect x="42" y="891" width="362" height="113" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="62" y="922" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#007F83" text-anchor="start">Final features X″</text>
+<text x="62" y="949" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">Compute and freeze integer detail D̂</text>
+<text x="62" y="974" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#243C52" text-anchor="start">from these final features</text>
+<rect x="584" y="868" width="337" height="77" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="604" y="899" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#007F83" text-anchor="start">Class head</text>
+<text x="604" y="926" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#243C52" text-anchor="start">cls(X″ + M r O)</text>
+<rect x="584" y="974" width="337" height="77" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="604" y="1005" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#007F83" text-anchor="start">Box head</text>
+<text x="604" y="1032" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#243C52" text-anchor="start">box(D̂)</text>
+<path d="M 404 925 L 490 925 L 490 907 L 578 907" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M 404 972 L 461 972 L 461 1013 L 578 1013" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="1020" y="868" width="338" height="77" rx="14" fill="#EDF3FA" stroke="#007F83" stroke-width="1.5"/>
+<text x="1040" y="899" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#007F83" text-anchor="start">Late residual</text>
+<text x="1040" y="926" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#243C52" text-anchor="start">r = ΔH − forecast ΔĤ</text>
+<path d="M 1020 907 L 927 907" fill="none" stroke="#007F83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="1020" y="991" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#586F82" text-anchor="start">The residual enters only the class path.</text>
+<text x="1020" y="1016" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#586F82" text-anchor="start">Box inputs remain fixed, including</text>
+<text x="1020" y="1041" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#586F82" text-anchor="start">when class addition saturates.</text>
+<path d="M 42 1069 L 1358 1069" fill="none" stroke="#CBDAE5" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="42" y="1096" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#586F82" text-anchor="start">Source: manuscript Section 2, Equations (1), (5), (6). Top panel states the real identity; the integer and head rules are shown explicitly.</text>
+</svg>

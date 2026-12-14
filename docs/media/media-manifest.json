@@ -1,0 +1,60 @@
+{
+  "source": {
+    "type": "author-provided screen recording",
+    "sha256": "4a3fd18b7d935748b3b26aa83fe9012e507a3105656a0cc0303897df9a93b468",
+    "bytes": 8910383,
+    "format": "WebM / VP8",
+    "width": 2452,
+    "height": 1327,
+    "duration_seconds": 8.718857,
+    "audio": false,
+    "filename": "ros2-gazebo-versal-original.webm"
+  },
+  "transformation": {
+    "scene_modifications": false,
+    "cropping": false,
+    "annotations_added": false,
+    "gif": "Entire source at 10 frames/s, scaled to 960 pixels wide, 256-colour palette without dithering, infinite loop.",
+    "mp4": "Entire source resampled to 30 frames/s, scaled to 1920 pixels wide with even height, H.264 CRF 20, faststart, metadata removed.",
+    "poster": "Frame at 0.65 seconds, scaled to 1920 pixels wide, metadata removed."
+  },
+  "assets": [
+    {
+      "filename": "ros2-gazebo-versal-demo.gif",
+      "bytes": 4485600,
+      "sha256": "500c6e924b96cfdd436bf0e66fb2fba5ea24fcf784b88442c2f0b573767939bf",
+      "width": 960,
+      "height": 520,
+      "frames": 88,
+      "duration_seconds": 8.8,
+      "loop": 0
+    },
+    {
+      "filename": "ros2-gazebo-versal-demo.mp4",
+      "bytes": 1525885,
+      "sha256": "552598b091b16a6974048614fa27134c621e96d75c24bf44bb6c2a6819126b97",
+      "codec": "H.264",
+      "width": 1920,
+      "height": 1040,
+      "pixel_format": "yuv420p",
+      "fps": 30,
+      "duration_seconds": 8.766667,
+      "faststart": true
+    },
+    {
+      "filename": "ros2-gazebo-versal-poster.png",
+      "bytes": 475237,
+      "sha256": "e3ab670bec374117cee7ed028a3908a898d100fa3d4c648b3f8959cb1b5ed701",
+      "width": 1920,
+      "height": 1039
+    }
+  ],
+  "observed_content": {
+    "simulator": "Gazebo Sim",
+    "camera_topic": "/ego/front/image",
+    "overlay_topic": "/splicev/overlay",
+    "backend_label": "board-graph-wavelet-320x192",
+    "route_status": "SOFTWARE/Dpub | OK",
+    "timings": "The captured overlay shows host timings around 180\u2013190 ms, device timings around 149 ms, and an age of 80.0 ms marked (sim). These are visible per-frame overlay values, not benchmark aggregates."
+  }
+}

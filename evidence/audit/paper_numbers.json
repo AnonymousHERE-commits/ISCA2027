@@ -1,0 +1,1228 @@
+{
+  "schema_version": 1,
+  "audit_kind": "current_manuscript_arithmetic_and_provenance",
+  "scope": "Printed numerical relationships, units, reporting domains and source identity. This does not reproduce or independently validate board, training, accuracy, power or ROS 2/Gazebo results.",
+  "source": {
+    "title": "SPLICE-V: A Representation-Guided Architecture for Graph-Wavelet Object Detection on Versal",
+    "filename": "SPLICE-V.pdf",
+    "repository_document": "paper/SPLICE-V.pdf",
+    "sha256": "1ad69f880b982a27ab2bf7f97ab85385bc703ef7cad57afeb391068ccb7816bc",
+    "pages": 12,
+    "metadata_creation_date": "2026-11-17T10:33:35Z",
+    "review_scope": "Transcribed manuscript values with page/table provenance; these are not new hardware, timing, power or accuracy measurements."
+  },
+  "metrics_file": "paper/metrics.json",
+  "metrics_sha256": "9a049af67636a0c5060b31aa2822e450c2e477dff73d005e168f778a43f14962",
+  "pdf_verification": "verified",
+  "summary": {
+    "pass": 100,
+    "fail": 0,
+    "skip": 0
+  },
+  "checks": [
+    {
+      "id": "schema",
+      "description": "Supported metrics schema",
+      "status": "PASS",
+      "source": {},
+      "expected": 1,
+      "observed": 1
+    },
+    {
+      "id": "source_hash_format",
+      "description": "Manuscript SHA-256 is a 64-character hex digest",
+      "status": "PASS",
+      "source": {}
+    },
+    {
+      "id": "source_pdf",
+      "description": "Manuscript bytes match the recorded source hash",
+      "status": "PASS",
+      "source": {
+        "file": "paper/SPLICE-V.pdf"
+      },
+      "expected": "1ad69f880b982a27ab2bf7f97ab85385bc703ef7cad57afeb391068ccb7816bc",
+      "observed": "1ad69f880b982a27ab2bf7f97ab85385bc703ef7cad57afeb391068ccb7816bc"
+    },
+    {
+      "id": "row_provenance",
+      "description": "Numeric rows retain page references and evidence classifications",
+      "status": "PASS",
+      "source": {},
+      "observed": 51,
+      "note": "Classifications describe the manuscript's evidence, not a new reproduction."
+    },
+    {
+      "id": "ledger_reference",
+      "description": "Table 8 reference-array subtotal",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "expected": 2.48091,
+      "observed": 2.48095,
+      "absolute_tolerance": 0.0005,
+      "note": "Times are independently rounded in the printed table."
+    },
+    {
+      "id": "ledger_full",
+      "description": "Table 8 full-array subtotal",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "expected": 2.499,
+      "observed": 2.49906,
+      "absolute_tolerance": 0.0005
+    },
+    {
+      "id": "ledger_printed_sum",
+      "description": "Stored sum of printed operator times",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "expected": 2.49906,
+      "observed": 2.49906,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "ledger_group_count",
+      "description": "Ten figure groups preserve the operator ledger",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "expected": 10,
+      "observed": 10
+    },
+    {
+      "id": "ledger_group_sum",
+      "description": "Grouped and original operator totals agree",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 8
+      },
+      "expected": 2.49906,
+      "observed": 2.49906,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "frame_cap",
+      "description": "Array service plus decode tail reproduces the rounded cap",
+      "status": "PASS",
+      "source": {
+        "page": [
+          7,
+          11
+        ],
+        "equation": 9,
+        "table": 8
+      },
+      "expected": 2.532,
+      "observed": 2.5315600000000003,
+      "absolute_tolerance": 0.0005,
+      "note": "PL joins are hidden by useful array work and are not added twice."
+    },
+    {
+      "id": "frame_cap_table3",
+      "description": "Ledger and Table 3 identify the same nominal cap",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 2.532,
+      "observed": 2.532,
+      "absolute_tolerance": 0
+    },
+    {
+      "id": "array_knee",
+      "description": "Inverse array-service period gives the rounded throughput knee",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "equation": 9
+      },
+      "expected": 400.2,
+      "observed": 400.15045657167093,
+      "absolute_tolerance": 0.05
+    },
+    {
+      "id": "matched_head_delta",
+      "description": "Matched-head latency saving agrees within input rounding",
+      "status": "PASS",
+      "source": {
+        "page": [
+          8,
+          9
+        ],
+        "figure": 4,
+        "table": 3
+      },
+      "expected": 0.297,
+      "observed": 0.2959999999999998,
+      "absolute_tolerance": 0.001,
+      "note": "The paper computes the 0.297-ms saving before rounding the displayed rows."
+    },
+    {
+      "id": "latency_order_native",
+      "description": "native: distribution summaries respect the cap",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "quality_domain_native",
+      "description": "native: accuracy retains its integer-reference domain",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "edp_native",
+      "description": "native: energy-delay product at 270 frames/s",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 116.6,
+      "observed": 116.64570000000002,
+      "absolute_tolerance": 0.08576500000000001,
+      "note": "Tolerance propagates the printed input precision."
+    },
+    {
+      "id": "latency_order_L0",
+      "description": "L0: distribution summaries respect the cap",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "quality_domain_L0",
+      "description": "L0: accuracy retains its integer-reference domain",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "edp_L0",
+      "description": "L0: energy-delay product at 270 frames/s",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 167.4,
+      "observed": 167.4424,
+      "absolute_tolerance": 0.09170500000000001,
+      "note": "Tolerance propagates the printed input precision."
+    },
+    {
+      "id": "latency_order_L1",
+      "description": "L1: distribution summaries respect the cap",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "quality_domain_L1",
+      "description": "L1: accuracy retains its integer-reference domain",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "edp_L1",
+      "description": "L1: energy-delay product at 270 frames/s",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 158.2,
+      "observed": 158.2368,
+      "absolute_tolerance": 0.09078,
+      "note": "Tolerance propagates the printed input precision."
+    },
+    {
+      "id": "latency_order_L2",
+      "description": "L2: distribution summaries respect the cap",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "quality_domain_L2",
+      "description": "L2: accuracy retains its integer-reference domain",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "edp_L2",
+      "description": "L2: energy-delay product at 270 frames/s",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 137.5,
+      "observed": 137.4546,
+      "absolute_tolerance": 0.088215,
+      "note": "Tolerance propagates the printed input precision."
+    },
+    {
+      "id": "latency_order_L2i",
+      "description": "L2i: distribution summaries respect the cap",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "quality_domain_L2i",
+      "description": "L2i: accuracy retains its integer-reference domain",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "edp_L2i",
+      "description": "L2i: energy-delay product at 270 frames/s",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 133.9,
+      "observed": 133.85838,
+      "absolute_tolerance": 0.087705,
+      "note": "Tolerance propagates the printed input precision."
+    },
+    {
+      "id": "latency_order_matched",
+      "description": "matched: distribution summaries respect the cap",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "quality_domain_matched",
+      "description": "matched: accuracy retains its integer-reference domain",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "edp_matched",
+      "description": "matched: energy-delay product at 270 frames/s",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 132.8,
+      "observed": 132.80288,
+      "absolute_tolerance": 0.08762,
+      "note": "Tolerance propagates the printed input precision."
+    },
+    {
+      "id": "latency_order_split",
+      "description": "split: distribution summaries respect the cap",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "quality_domain_split",
+      "description": "split: accuracy retains its integer-reference domain",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      }
+    },
+    {
+      "id": "edp_split",
+      "description": "split: energy-delay product at 270 frames/s",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 119.0,
+      "observed": 119.05464,
+      "absolute_tolerance": 0.08617000000000001,
+      "note": "Tolerance propagates the printed input precision."
+    },
+    {
+      "id": "energy_native_30",
+      "description": "native: E(30) from idle and dynamic energy",
+      "status": "PASS",
+      "source": {
+        "page": [
+          9,
+          11
+        ],
+        "table": 3,
+        "section": 4
+      },
+      "expected": 253.78,
+      "observed": 253.78333333333333,
+      "absolute_tolerance": 0.01,
+      "note": "0.01 mJ tolerance accommodates independently rounded dynamic and total energy."
+    },
+    {
+      "id": "energy_native_270",
+      "description": "native: E(270) from idle and dynamic energy",
+      "status": "PASS",
+      "source": {
+        "page": [
+          9,
+          11
+        ],
+        "table": 3,
+        "section": 4
+      },
+      "expected": 46.38,
+      "observed": 46.37592592592593,
+      "absolute_tolerance": 0.01,
+      "note": "0.01 mJ tolerance accommodates independently rounded dynamic and total energy."
+    },
+    {
+      "id": "energy_split_30",
+      "description": "split: E(30) from idle and dynamic energy",
+      "status": "PASS",
+      "source": {
+        "page": [
+          9,
+          11
+        ],
+        "table": 3,
+        "section": 4
+      },
+      "expected": 254.43,
+      "observed": 254.42333333333335,
+      "absolute_tolerance": 0.01,
+      "note": "0.01 mJ tolerance accommodates independently rounded dynamic and total energy."
+    },
+    {
+      "id": "energy_split_270",
+      "description": "split: E(270) from idle and dynamic energy",
+      "status": "PASS",
+      "source": {
+        "page": [
+          9,
+          11
+        ],
+        "table": 3,
+        "section": 4
+      },
+      "expected": 47.02,
+      "observed": 47.01592592592593,
+      "absolute_tolerance": 0.01,
+      "note": "0.01 mJ tolerance accommodates independently rounded dynamic and total energy."
+    },
+    {
+      "id": "energy_load_difference_native",
+      "description": "native: 30/270-fps energy difference follows the idle floor",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 207.4,
+      "observed": 207.40740740740742,
+      "absolute_tolerance": 0.01
+    },
+    {
+      "id": "energy_load_difference_L0",
+      "description": "L0: 30/270-fps energy difference follows the idle floor",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 207.40000000000003,
+      "observed": 207.40740740740742,
+      "absolute_tolerance": 0.01
+    },
+    {
+      "id": "energy_load_difference_L1",
+      "description": "L1: 30/270-fps energy difference follows the idle floor",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 207.40000000000003,
+      "observed": 207.40740740740742,
+      "absolute_tolerance": 0.01
+    },
+    {
+      "id": "energy_load_difference_L2",
+      "description": "L2: 30/270-fps energy difference follows the idle floor",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 207.41,
+      "observed": 207.40740740740742,
+      "absolute_tolerance": 0.01
+    },
+    {
+      "id": "energy_load_difference_L2i",
+      "description": "L2i: 30/270-fps energy difference follows the idle floor",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 207.4,
+      "observed": 207.40740740740742,
+      "absolute_tolerance": 0.01
+    },
+    {
+      "id": "energy_load_difference_matched",
+      "description": "matched: 30/270-fps energy difference follows the idle floor",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 207.41,
+      "observed": 207.40740740740742,
+      "absolute_tolerance": 0.01
+    },
+    {
+      "id": "energy_load_difference_split",
+      "description": "split: 30/270-fps energy difference follows the idle floor",
+      "status": "PASS",
+      "source": {
+        "page": 9,
+        "table": 3
+      },
+      "expected": 207.41,
+      "observed": 207.40740740740742,
+      "absolute_tolerance": 0.01
+    },
+    {
+      "id": "resource_capacity_0",
+      "description": "Total memory tiles: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 7.445,
+        "capacity": 8.913,
+        "unit": "MB"
+      }
+    },
+    {
+      "id": "resource_fraction_0",
+      "description": "Total memory tiles: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 83.52967575451588,
+      "observed": 83.52967575451588,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_0",
+      "description": "Total memory tiles: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_1",
+      "description": "Largest memory-tile load: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 0.439,
+        "capacity": 0.524,
+        "unit": "MB"
+      }
+    },
+    {
+      "id": "resource_fraction_1",
+      "description": "Largest memory-tile load: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 83.77862595419846,
+      "observed": 83.77862595419846,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_1",
+      "description": "Largest memory-tile load: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_2",
+      "description": "Matched interleaved memory: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 8.61,
+        "capacity": 8.913,
+        "unit": "MB"
+      }
+    },
+    {
+      "id": "resource_fraction_2",
+      "description": "Matched interleaved memory: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 96.60047122181084,
+      "observed": 96.60047122181084,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_2",
+      "description": "Matched interleaved memory: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_3",
+      "description": "Program per AIE worker: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 15.6,
+        "capacity": 16,
+        "unit": "KiB"
+      }
+    },
+    {
+      "id": "resource_fraction_3",
+      "description": "Program per AIE worker: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 97.5,
+      "observed": 97.5,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_3",
+      "description": "Program per AIE worker: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_4",
+      "description": "DSP58 allocation: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 104,
+        "capacity": 464,
+        "unit": "slices"
+      }
+    },
+    {
+      "id": "resource_fraction_4",
+      "description": "DSP58 allocation: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 22.413793103448278,
+      "observed": 22.413793103448278,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_4",
+      "description": "DSP58 allocation: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_5",
+      "description": "LUT: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 66000,
+        "capacity": 150000,
+        "unit": "LUTs"
+      }
+    },
+    {
+      "id": "resource_fraction_5",
+      "description": "LUT: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 44.0,
+      "observed": 44.0,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_5",
+      "description": "LUT: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_6",
+      "description": "FF: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 94000,
+        "capacity": 300000,
+        "unit": "FFs"
+      }
+    },
+    {
+      "id": "resource_fraction_6",
+      "description": "FF: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 31.333333333333332,
+      "observed": 31.333333333333332,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_6",
+      "description": "FF: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_7",
+      "description": "BRAM36: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 108,
+        "capacity": 155,
+        "unit": "blocks"
+      }
+    },
+    {
+      "id": "resource_fraction_7",
+      "description": "BRAM36: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 69.6774193548387,
+      "observed": 69.6774193548387,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_7",
+      "description": "BRAM36: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_8",
+      "description": "URAM: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 46,
+        "capacity": 155,
+        "unit": "blocks"
+      }
+    },
+    {
+      "id": "resource_fraction_8",
+      "description": "URAM: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 29.677419354838708,
+      "observed": 29.677419354838708,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_8",
+      "description": "URAM: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_9",
+      "description": "AIE service at nine cameras: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 67.5,
+        "capacity": 100,
+        "unit": "percent of camera period"
+      }
+    },
+    {
+      "id": "resource_fraction_9",
+      "description": "AIE service at nine cameras: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 67.5,
+      "observed": 67.5,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_9",
+      "description": "AIE service at nine cameras: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_10",
+      "description": "P5 weight supply: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 10.9,
+        "capacity": 20.8,
+        "unit": "B/cycle"
+      }
+    },
+    {
+      "id": "resource_fraction_10",
+      "description": "P5 weight supply: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 52.40384615384615,
+      "observed": 52.40384615384615,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_10",
+      "description": "P5 weight supply: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "resource_capacity_11",
+      "description": "C2PSA weight supply: within stated capacity",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "observed": {
+        "value": 17.1,
+        "capacity": 20.8,
+        "unit": "B/cycle"
+      }
+    },
+    {
+      "id": "resource_fraction_11",
+      "description": "C2PSA weight supply: plotted capacity fraction",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 82.21153846153847,
+      "observed": 82.21153846153847,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "resource_bound_label_11",
+      "description": "C2PSA weight supply: upper-bound semantics preserved",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      }
+    },
+    {
+      "id": "memory_capacity_bytes",
+      "description": "Memory capacity from memory-tile count and KiB",
+      "status": "PASS",
+      "source": {
+        "page": 5,
+        "section": 3
+      },
+      "expected": 8912896,
+      "observed": 8912896,
+      "absolute_tolerance": 0
+    },
+    {
+      "id": "memory_capacity_mb",
+      "description": "Decimal MB capacity agrees with the printed Table 9 value",
+      "status": "PASS",
+      "source": {
+        "page": 11,
+        "table": 9
+      },
+      "expected": 8.913,
+      "observed": 8.912896,
+      "absolute_tolerance": 0.0005
+    },
+    {
+      "id": "boundary_total",
+      "description": "Compact boundary equals its two transfer directions",
+      "status": "PASS",
+      "source": {
+        "page": [
+          4,
+          6
+        ],
+        "section": 3,
+        "figure": 3
+      },
+      "expected": 535,
+      "observed": 535,
+      "absolute_tolerance": 0
+    },
+    {
+      "id": "boundary_ratio",
+      "description": "Traffic ratio from decimal boundary volumes",
+      "status": "PASS",
+      "source": {
+        "page": [
+          4,
+          6
+        ],
+        "section": 3,
+        "figure": 3
+      },
+      "expected": 5.981308411214953,
+      "observed": 5.981308411214953,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "boundary_reduction",
+      "description": "Traffic reduction from decimal boundary volumes",
+      "status": "PASS",
+      "source": {
+        "page": [
+          4,
+          6
+        ],
+        "section": 3,
+        "figure": 3
+      },
+      "expected": 83.28125,
+      "observed": 83.28125,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "boundary_bandwidth",
+      "description": "Six 64-bit, 400-MHz streams provide the stated directional budget",
+      "status": "PASS",
+      "source": {
+        "page": [
+          4,
+          6
+        ],
+        "section": 3,
+        "figure": 3
+      },
+      "expected": 19.2,
+      "observed": 19.2,
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "id": "largest_payload",
+      "description": "Largest printed payload fits the handoff budget",
+      "status": "PASS",
+      "source": {
+        "page": [
+          4,
+          6
+        ],
+        "section": 3,
+        "figure": 3
+      },
+      "expected": 12.5,
+      "observed": 8.958333333333334,
+      "note": "KB divided by GB/s gives microseconds in the paper's decimal units."
+    },
+    {
+      "id": "operating_point_domain",
+      "description": "Deployment-threshold result remains explicitly modeled",
+      "status": "PASS",
+      "source": {
+        "page": [
+          1,
+          9
+        ],
+        "section": 4,
+        "figure": 5
+      },
+      "observed": {
+        "core_rate_scale": 0.858,
+        "nominal_table_kind": "board"
+      }
+    },
+    {
+      "id": "operating_point_values",
+      "description": "Threshold and nominal timing/energy values remain separate",
+      "status": "PASS",
+      "source": {
+        "page": [
+          1,
+          9
+        ],
+        "section": 4,
+        "figure": 5
+      },
+      "note": "This check preserves the reporting distinction; it does not reproduce the sensitivity model."
+    },
+    {
+      "id": "exchange_32",
+      "description": "32 lanes: capped exchange time including certificate",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 0.558,
+      "observed": 0.5577093333333334,
+      "absolute_tolerance": 0.0005
+    },
+    {
+      "id": "join_32",
+      "description": "32 lanes: complete join time",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 0.583,
+      "observed": 0.5827093333333334,
+      "absolute_tolerance": 0.0005
+    },
+    {
+      "id": "slack_32",
+      "description": "32 lanes: slack after reserving one further unit",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": -63,
+      "observed": -62.70933333333346,
+      "absolute_tolerance": 0.5
+    },
+    {
+      "id": "exchange_64",
+      "description": "64 lanes: capped exchange time including certificate",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 0.332,
+      "observed": 0.3319493333333333,
+      "absolute_tolerance": 0.0005
+    },
+    {
+      "id": "join_64",
+      "description": "64 lanes: complete join time",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 0.357,
+      "observed": 0.35694933333333334,
+      "absolute_tolerance": 0.0005
+    },
+    {
+      "id": "slack_64",
+      "description": "64 lanes: slack after reserving one further unit",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 163,
+      "observed": 163.05066666666661,
+      "absolute_tolerance": 0.5
+    },
+    {
+      "id": "exchange_cycles_64",
+      "description": "64 lanes: Equation (8) plus terminal certificate",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 76144,
+      "observed": 76144,
+      "absolute_tolerance": 0
+    },
+    {
+      "id": "exchange_128",
+      "description": "128 lanes: capped exchange time including certificate",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 0.219,
+      "observed": 0.2190693333333333,
+      "absolute_tolerance": 0.0005
+    },
+    {
+      "id": "join_128",
+      "description": "128 lanes: complete join time",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 0.244,
+      "observed": 0.2440693333333333,
+      "absolute_tolerance": 0.0005
+    },
+    {
+      "id": "slack_128",
+      "description": "128 lanes: slack after reserving one further unit",
+      "status": "PASS",
+      "source": {
+        "page": 7,
+        "table": 2,
+        "equation": 8
+      },
+      "expected": 276,
+      "observed": 275.93066666666664,
+      "absolute_tolerance": 0.5
+    }
+  ]
+}

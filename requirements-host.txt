@@ -1,0 +1,4 @@
+# Dependencies for CPU reference, data-adapter and orchestration verification.
+# The forward-only torch shim keeps these checks independent of a GPU/PyTorch install.
+numpy>=1.24,<3
+Pillow>=10,<14
