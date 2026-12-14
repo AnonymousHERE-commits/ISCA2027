@@ -75,7 +75,7 @@ the speed of simulated time: add `--video` after the backend file. Problems and 
 [board guide](versal/README.md#if-something-does-not-work) and [runbook](docs/10_runbook.md).
 
 **The recording's release.** The overlay of the recording names its release
-`board-graph-wavelet-320x192`: the graph-wavelet checkpoint `weights/splice/Graph-Wavelet.pt`,
+`board-graph-wavelet-320x192`: the release of the checkpoint file `weights/splice/Graph-Wavelet.pt`,
 exported with `$PY scripts/versal.py export --weights weights/splice/Graph-Wavelet.pt --imgsz 320
 --band 64:416` and deployed as above. That checkpoint is not part of this artifact, so step 4
 builds the release from the published YOLO26-N weights (`yolo26n-320x192`, overlay

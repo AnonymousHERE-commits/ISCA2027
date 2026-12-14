@@ -38,7 +38,7 @@ For an experiment using this integration, record the backend and model identity,
 
 The application's complete software is in [ros2_gazebo_demo/](../ros2_gazebo_demo/README.md): the Gazebo Harmonic worlds and systems rendered by Ogre2, the ROS 2 Jazzy nodes, the board service and the tool that exports a release, assembles the board's Python runtime, deploys both over SSH and checks the board's detections box for box against the workstation. With a Versal board connected to the workstation, its guide runs this application.
 
-The capture's release, `graph-wavelet-320x192`, is the graph-wavelet checkpoint exported with `scripts/versal.py export --weights weights/splice/Graph-Wavelet.pt --imgsz 320 --band 64:416`. That checkpoint is not part of the repository, so the guide's default release is built from the published YOLO26-N weights (`yolo26n-320x192`, overlay `board-yolo26n-320x192`); with the checkpoint in place, the same commands give the capture's release. `SOFTWARE/Dpub` is ONNX Runtime on the board's Cortex-A72 cores.
+The capture's release, `graph-wavelet-320x192`, is the checkpoint file `weights/splice/Graph-Wavelet.pt` exported with `scripts/versal.py export --weights weights/splice/Graph-Wavelet.pt --imgsz 320 --band 64:416`. That checkpoint is not part of the repository, so the guide's default release is built from the published YOLO26-N weights (`yolo26n-320x192`, overlay `board-yolo26n-320x192`); with the checkpoint in place, the same commands give the capture's release. `SOFTWARE/Dpub` is ONNX Runtime on the board's Cortex-A72 cores.
 
 ## Playback
 
