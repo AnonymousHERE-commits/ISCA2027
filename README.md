@@ -10,6 +10,10 @@
 
 [Detection examples](#splice-in-crowded-scenes) · [Architecture](docs/ARCHITECTURE.md) · [Results and plots](docs/RESULTS.md) · [Build and run](docs/BUILD_AND_RUN.md) · [Source and validation guide](docs/STATUS.md) · [Documentation index](docs/README.md)
 
+**[TE0950 hardware verification and downloads](hardware/te0950/slice34/)** · [Block diagrams](hardware/te0950/slice34/figures/SPLICE34_diagrams.pdf) · [ADF and worker sources](hardware/te0950/slice34/src/) · [Compiled archive](hardware/te0950/slice34/artifacts/slice34.tar.xz)
+
+The 34-worker G05 board test recorded zero mismatches across 190 synthetic commands and 23,830 response words. The package includes an offline replay, per-worker routing evidence and anonymized build artifacts.
+
 ---
 
 ## Why SPLICE-V

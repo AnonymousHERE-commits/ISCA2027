@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940"><title>From ADF source to numerical evidence</title>
+<rect x="0" y="0" width="1600" height="940" rx="0" fill="#f6fafb" stroke="#f6fafb" stroke-width="1.5"/>
+<text x="48" y="49" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#00746f" font-weight="700" text-anchor="start">SPLICE-V     /     TE0950     /     VE2302</text>
+<text x="1552" y="49" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#51697a" font-weight="700" text-anchor="end">03   /   03</text>
+<text x="48" y="110" font-family="DejaVu Sans, sans-serif" font-size="43" fill="#102c43" font-weight="700" text-anchor="start">From ADF source to numerical evidence</text>
+<text x="48" y="151" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#51697a" font-weight="400" text-anchor="start">Vitis 2025.2   /   The tested hardware build and the independent CPU replay answer different questions.</text>
+<rect x="48" y="190" width="450" height="157" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="68" y="226" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#245cac" font-weight="700" text-anchor="start">AIE source</text>
+<text x="68" y="262" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">sv_graph.cpp + sv_graph.h</text>
+<text x="68" y="291" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Eight worker classes</text>
+<text x="68" y="320" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Shared integer dispatcher</text>
+<rect x="575" y="190" width="450" height="157" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="595" y="226" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#00746f" font-weight="700" text-anchor="start">Platform</text>
+<text x="595" y="262" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">te0950_splicev.xpfm</text>
+<text x="595" y="291" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">References platform hardware</text>
+<text x="595" y="320" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">and software exports</text>
+<rect x="1102" y="190" width="450" height="157" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="1122" y="226" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#ab490e" font-weight="700" text-anchor="start">PL kernels</text>
+<text x="1122" y="262" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Seven XO files</text>
+<text x="1122" y="291" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">13 PL compute units</text>
+<text x="1122" y="320" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">connectivity.cfg</text>
+<rect x="48" y="405" width="450" height="127" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="68" y="441" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#245cac" font-weight="700" text-anchor="start">AIE compilation</text>
+<text x="68" y="477" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">libadf.a   •   34 workers</text>
+<text x="68" y="506" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Compiler-assigned packet IDs</text>
+<rect x="575" y="405" width="450" height="127" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="595" y="441" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#00746f" font-weight="700" text-anchor="start">Hardware link</text>
+<text x="595" y="477" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">splicev.xsa   •   300 MHz PL</text>
+<text x="595" y="506" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Routed setup slack +0.001 ns</text>
+<rect x="1102" y="405" width="450" height="127" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="1122" y="441" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#ab490e" font-weight="700" text-anchor="start">Packaging</text>
+<text x="1122" y="477" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">BOOT.BIN + splicev.xclbin</text>
+<text x="1122" y="506" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">XRT starts graph g after boot</text>
+<path d="M273 347L273 405" stroke="#245cac" stroke-width="3" fill="none"/>
+<path d="M273 405l6 -12l-12 0Z" fill="#245cac"/>
+<path d="M498 468L575 468" stroke="#245cac" stroke-width="3" fill="none"/>
+<path d="M575 468l-12 6l0 -12Z" fill="#245cac"/>
+<path d="M800 347L800 405" stroke="#00746f" stroke-width="3" fill="none"/>
+<path d="M800 405l6 -12l-12 0Z" fill="#00746f"/>
+<path d="M1327 347L1327 371" stroke="#ab490e" stroke-width="3" fill="none"/>
+<path d="M1327 371L973 371" stroke="#ab490e" stroke-width="3" fill="none"/>
+<path d="M973 371L973 405" stroke="#ab490e" stroke-width="3" fill="none"/>
+<path d="M973 405l6 -12l-12 0Z" fill="#ab490e"/>
+<path d="M1025 468L1102 468" stroke="#00746f" stroke-width="3" fill="none"/>
+<path d="M1102 468l-12 6l0 -12Z" fill="#00746f"/>
+<path d="M1327 532L1327 605" stroke="#ab490e" stroke-width="3" fill="none"/>
+<path d="M1327 605l6 -12l-12 0Z" fill="#ab490e"/>
+<rect x="48" y="605" width="663" height="221" rx="12" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="74" y="647" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#245cac" font-weight="700" text-anchor="start">Reader check   /   CPU replay</text>
+<text x="74" y="689" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#102c43" font-weight="400" text-anchor="start">Compile host_units.cpp with the dispatcher.</text>
+<text x="74" y="723" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#102c43" font-weight="400" text-anchor="start">Replay Basic, Toy0 and Toy1 once.</text>
+<text x="74" y="757" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#102c43" font-weight="700" text-anchor="start">38 commands   •   4,766 response words</text>
+<text x="74" y="791" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#102c43" font-weight="400" text-anchor="start">Compare every output word to the saved vectors.</text>
+<rect x="740" y="605" width="812" height="221" rx="12" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="768" y="647" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#00746f" font-weight="700" text-anchor="start">Original board test   /   G05</text>
+<text x="768" y="689" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#102c43" font-weight="400" text-anchor="start">Boot the TE0950 and check the installed file hashes.</text>
+<text x="768" y="723" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#102c43" font-weight="400" text-anchor="start">Run the three suites five times with rotated Basic assignments.</text>
+<text x="768" y="757" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#102c43" font-weight="700" text-anchor="start">190 commands   •   23,830 response words   •   0 mismatches</text>
+<text x="768" y="791" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#102c43" font-weight="400" text-anchor="start">Audit the per-suite counts and worker coverage with verify.py.</text>
+<path d="M48 867L1552 867" stroke="#d3e2e8" stroke-width="3" fill="none"/>
+<text x="48" y="907" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#51697a" font-weight="400" text-anchor="start">The physical run used the original binaries. Public copies have redacted build paths and separate checksums.</text></svg>

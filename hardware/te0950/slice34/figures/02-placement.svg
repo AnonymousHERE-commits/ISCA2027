@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940"><title>Where the 34 workers were placed</title>
+<rect x="0" y="0" width="1600" height="940" rx="0" fill="#f6fafb" stroke="#f6fafb" stroke-width="1.5"/>
+<text x="48" y="49" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#00746f" font-weight="700" text-anchor="start">SPLICE-V     /     TE0950     /     VE2302</text>
+<text x="1552" y="49" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#51697a" font-weight="700" text-anchor="end">02   /   03</text>
+<text x="48" y="110" font-family="DejaVu Sans, sans-serif" font-size="43" fill="#102c43" font-weight="700" text-anchor="start">Where the 34 workers were placed</text>
+<text x="48" y="151" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#51697a" font-weight="400" text-anchor="start">Each block shows the worker ID, opcode class and used program bytes. Color identifies its packet lane.</text>
+<rect x="48" y="190" width="360" height="61" rx="12" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="66" y="229" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="start">p0    /    9 workers</text>
+<rect x="428" y="190" width="360" height="61" rx="12" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="446" y="229" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="start">p1    /    9 workers</text>
+<rect x="808" y="190" width="360" height="61" rx="12" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="826" y="229" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="start">p2    /    8 workers</text>
+<rect x="1188" y="190" width="360" height="61" rx="12" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="1206" y="229" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="start">p3    /    8 workers</text>
+<text x="99" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">0</text>
+<text x="186" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">1</text>
+<text x="273" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">2</text>
+<text x="360" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">3</text>
+<text x="447" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">4</text>
+<text x="534" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">5</text>
+<text x="621" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">6</text>
+<text x="708" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">7</text>
+<text x="795" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">8</text>
+<text x="882" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">9</text>
+<text x="969" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">10</text>
+<text x="1056" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">11</text>
+<text x="1143" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">12</text>
+<text x="1230" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">13</text>
+<text x="1317" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">14</text>
+<text x="1404" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">15</text>
+<text x="1491" y="303" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">16</text>
+<rect x="754" y="320" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="795" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W0</text>
+<text x="795" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">CONV</text>
+<text x="795" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">10624</text>
+<rect x="493" y="472" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="534" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W1</text>
+<text x="534" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">GEMM</text>
+<text x="534" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">8416</text>
+<rect x="319" y="320" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="360" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W2</text>
+<text x="360" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">STENCIL</text>
+<text x="360" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">15792</text>
+<rect x="667" y="472" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="708" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W3</text>
+<text x="708" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">LUT</text>
+<text x="708" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">9168</text>
+<rect x="580" y="320" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="621" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W4</text>
+<text x="621" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">PERMUTE</text>
+<text x="621" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">5808</text>
+<rect x="580" y="472" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="621" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W5</text>
+<text x="621" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">SEGOPS</text>
+<text x="621" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">14400</text>
+<rect x="493" y="320" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="534" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W6</text>
+<text x="534" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">TAPMOD</text>
+<text x="534" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">13472</text>
+<rect x="667" y="320" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="708" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W7</text>
+<text x="708" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">HEAD</text>
+<text x="708" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">11856</text>
+<rect x="754" y="472" width="82" height="141" rx="7" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="795" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="middle">W8</text>
+<text x="795" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">CONV</text>
+<text x="795" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">10624</text>
+<rect x="319" y="472" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="360" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W9</text>
+<text x="360" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">GEMM</text>
+<text x="360" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">8416</text>
+<rect x="406" y="472" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="447" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W10</text>
+<text x="447" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">STENCIL</text>
+<text x="447" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">15792</text>
+<rect x="58" y="320" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="99" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W11</text>
+<text x="99" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">LUT</text>
+<text x="99" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">9168</text>
+<rect x="232" y="320" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="273" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W12</text>
+<text x="273" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">PERMUTE</text>
+<text x="273" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">5808</text>
+<rect x="58" y="472" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="99" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W13</text>
+<text x="99" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">SEGOPS</text>
+<text x="99" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">14400</text>
+<rect x="232" y="472" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="273" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W14</text>
+<text x="273" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">TAPMOD</text>
+<text x="273" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">13472</text>
+<rect x="145" y="472" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="186" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W15</text>
+<text x="186" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">HEAD</text>
+<text x="186" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">11856</text>
+<rect x="145" y="320" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="186" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W16</text>
+<text x="186" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">CONV</text>
+<text x="186" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">10624</text>
+<rect x="406" y="320" width="82" height="141" rx="7" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="447" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="middle">W17</text>
+<text x="447" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">GEMM</text>
+<text x="447" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">8416</text>
+<rect x="1189" y="472" width="82" height="141" rx="7" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="1230" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="middle">W18</text>
+<text x="1230" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">STENCIL</text>
+<text x="1230" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">15792</text>
+<rect x="1450" y="472" width="82" height="141" rx="7" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="1491" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="middle">W19</text>
+<text x="1491" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">LUT</text>
+<text x="1491" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">9168</text>
+<rect x="1363" y="472" width="82" height="141" rx="7" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="1404" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="middle">W20</text>
+<text x="1404" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">PERMUTE</text>
+<text x="1404" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">5808</text>
+<rect x="1363" y="320" width="82" height="141" rx="7" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="1404" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="middle">W21</text>
+<text x="1404" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">SEGOPS</text>
+<text x="1404" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">14400</text>
+<rect x="1450" y="320" width="82" height="141" rx="7" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="1491" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="middle">W22</text>
+<text x="1491" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">TAPMOD</text>
+<text x="1491" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">13472</text>
+<rect x="1276" y="472" width="82" height="141" rx="7" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="1317" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="middle">W23</text>
+<text x="1317" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">HEAD</text>
+<text x="1317" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">11856</text>
+<rect x="1276" y="320" width="82" height="141" rx="7" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="1317" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="middle">W24</text>
+<text x="1317" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">CONV</text>
+<text x="1317" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">10624</text>
+<rect x="1189" y="320" width="82" height="141" rx="7" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="1230" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="middle">W25</text>
+<text x="1230" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">GEMM</text>
+<text x="1230" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">8416</text>
+<rect x="841" y="320" width="82" height="141" rx="7" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="882" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="middle">W26</text>
+<text x="882" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">STENCIL</text>
+<text x="882" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">15792</text>
+<rect x="1102" y="472" width="82" height="141" rx="7" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="1143" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="middle">W27</text>
+<text x="1143" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">LUT</text>
+<text x="1143" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">9168</text>
+<rect x="928" y="472" width="82" height="141" rx="7" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="969" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="middle">W28</text>
+<text x="969" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">PERMUTE</text>
+<text x="969" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">5808</text>
+<rect x="1015" y="472" width="82" height="141" rx="7" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="1056" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="middle">W29</text>
+<text x="1056" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">SEGOPS</text>
+<text x="1056" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">14400</text>
+<rect x="928" y="320" width="82" height="141" rx="7" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="969" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="middle">W30</text>
+<text x="969" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">TAPMOD</text>
+<text x="969" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">13472</text>
+<rect x="1015" y="320" width="82" height="141" rx="7" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="1056" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="middle">W31</text>
+<text x="1056" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">HEAD</text>
+<text x="1056" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">11856</text>
+<rect x="1102" y="320" width="82" height="141" rx="7" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="1143" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="middle">W32</text>
+<text x="1143" y="398" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">CONV</text>
+<text x="1143" y="435" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">10624</text>
+<rect x="841" y="472" width="82" height="141" rx="7" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="882" y="512" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="middle">W33</text>
+<text x="882" y="550" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#102c43" font-weight="700" text-anchor="middle">GEMM</text>
+<text x="882" y="587" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#102c43" font-weight="400" text-anchor="middle">8416</text>
+<text x="27" y="552" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">0</text>
+<text x="27" y="400" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="middle">1</text>
+<rect x="48" y="651" width="474" height="179" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="68" y="687" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#245cac" font-weight="700" text-anchor="start">17 columns × 2 rows</text>
+<text x="68" y="723" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Compiler coordinates (column, row).</text>
+<text x="68" y="752" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">The two rows are 1 above and 0 below.</text>
+<text x="68" y="781" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Each occupied core has one worker.</text>
+<rect x="548" y="651" width="495" height="179" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="568" y="687" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#00746f" font-weight="700" text-anchor="start">15,792 B peak program size</text>
+<text x="568" y="723" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">16,384 B available per core.</text>
+<text x="568" y="752" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">The largest program leaves 592 B free.</text>
+<text x="568" y="781" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Program size excludes data memory.</text>
+<rect x="1069" y="651" width="483" height="179" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="1089" y="687" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#ab490e" font-weight="700" text-anchor="start">34 logical routes covered</text>
+<text x="1089" y="723" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Every worker received at least one</text>
+<text x="1089" y="752" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">valid Basic command with payload.</text>
+<text x="1089" y="781" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Coverage comes from host assignments.</text>
+<path d="M48 867L1552 867" stroke="#d3e2e8" stroke-width="3" fill="none"/>
+<text x="48" y="907" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#51697a" font-weight="400" text-anchor="start">Sources   /   AIE compiler mapping and program-memory reports, workers.json and the five G05 routing records.</text></svg>

@@ -1,0 +1,42 @@
+{
+  "boot_id_changed": true,
+  "board": "TE0950",
+  "part": "xcve2302-sfva784-1LP-e-S",
+  "toolchain": "2025.2",
+  "xclbin_uuid": "bc885653-0eab-5ba8-5c22-7377d0c58e2f",
+  "external_sha256": {
+    "BOOT.BIN": "d6405d0c44890d3f415742837596755f52bc9698d250297e8aaaeaf552998184",
+    "splicev.xclbin": "3e4a99a5929824b23b1f3b4e79eac5090d2e7489051a6922a58ad58e5236be23",
+    "Image": "79359c3f0af65cef3dbabab725b156a4b7b1925f781ab42f2f997be70f6dc86c",
+    "boot.scr": "ac5f09919439a3a94cf9729ac070d26f6e637acae91796f74f6416d3c10e748e",
+    "libadf.a": "e8ff814543e40939c799fbebb0d6a0d7e0dd2419c35ef79d1820a05ce9534209",
+    "te0950_splicev.xpfm": "c7af15a9c1c7831e213ea4d21f8ca0bb36f127b9e489f61876b44c67fb6fe93c",
+    "splicev.xsa": "58c7d5b8d20cf974f645914fdd9f113c794518e0bddd26b7bb1db48dce06318e",
+    "sv_exchange1.xo": "8e23405d5d42d116dfdb6be931d2f8f5fb02db211072d30ea7c28f61a6a1aeea",
+    "sv_exchange2.xo": "daf9476e32863c115e754ccd1ca06084484cab928cf0f8b6fac59eab7c8bc83a",
+    "sv_gate.xo": "786d6fadbf3bd5b79bc8f6139a56e297c62a0c993447372f59bc02a7db50db68",
+    "sv_linkage.xo": "00bbda61d2344a6dfcc8a1ae9538fdf12077834489f2d9fa3a6e43cc4c30f19c",
+    "sv_pkt_mm2s.xo": "34546b3524161a0f8a23d604e8559245722234529e53103d7fd0d4afe792fc84",
+    "sv_pkt_s2mm.xo": "fbd03e5d4d9cd87edd83e98e2be30d57f012af6469c2ea82eac339e0317d81cc",
+    "sv_reserve.xo": "0b3141835e2ebde4acef170467300317e506e2fb5d665c60bdc525ffaaa40145"
+  },
+  "connectivity_sha256": "edf5a170951c7874f9ecf734ef312667acef577da3c55f1b27166bf7fe5edaea",
+  "full_reference_tree_sha256": "f6d94e31ba9dfb398812e329945d5b60dc5970e15fa35a11c2fbb5fa4310d33b",
+  "routed": {
+    "pl_target_MHz": 300,
+    "WNS_ns": 0.001,
+    "TNS_ns": 0,
+    "WHS_ns": 0.001,
+    "setup_failures": 0,
+    "hold_failures": 0,
+    "pulse_failures": 0,
+    "CLB_LUTs": 112899,
+    "FFs": 169258,
+    "RAMB36": 80,
+    "RAMB18": 30,
+    "URAM": 44,
+    "DSP58": 94,
+    "NoC_warning": "75-4216",
+    "positive_bandwidth_rows_with_zero_estimate": 10
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "set": "single34_pkt",
+  "graph": "g",
+  "n_workers": 34,
+  "topology": "pkt",
+  "workers": [
+    {
+      "index": 0,
+      "mask": 1,
+      "mask_hex": "0x01",
+      "bodies": [
+        "CONV"
+      ],
+      "kernel": "sv_worker_pkt_m01",
+      "plio": 0,
+      "port": 0,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 1,
+      "mask": 2,
+      "mask_hex": "0x02",
+      "bodies": [
+        "GEMM"
+      ],
+      "kernel": "sv_worker_pkt_m02",
+      "plio": 0,
+      "port": 1,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 2,
+      "mask": 4,
+      "mask_hex": "0x04",
+      "bodies": [
+        "STENCIL"
+      ],
+      "kernel": "sv_worker_pkt_m04",
+      "plio": 0,
+      "port": 2,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 3,
+      "mask": 8,
+      "mask_hex": "0x08",
+      "bodies": [
+        "LUT"
+      ],
+      "kernel": "sv_worker_pkt_m08",
+      "plio": 0,
+      "port": 3,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 4,
+      "mask": 16,
+      "mask_hex": "0x10",
+      "bodies": [
+        "PERMUTE"
+      ],
+      "kernel": "sv_worker_pkt_m10",
+      "plio": 0,
+      "port": 4,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 5,
+      "mask": 32,
+      "mask_hex": "0x20",
+      "bodies": [
+        "SEGOPS"
+      ],
+      "kernel": "sv_worker_pkt_m20",
+      "plio": 0,
+      "port": 5,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 6,
+      "mask": 64,
+      "mask_hex": "0x40",
+      "bodies": [
+        "TAPMOD"
+      ],
+      "kernel": "sv_worker_pkt_m40",
+      "plio": 0,
+      "port": 6,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 7,
+      "mask": 128,
+      "mask_hex": "0x80",
+      "bodies": [
+        "HEAD"
+      ],
+      "kernel": "sv_worker_pkt_m80",
+      "plio": 0,
+      "port": 7,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 8,
+      "mask": 1,
+      "mask_hex": "0x01",
+      "bodies": [
+        "CONV"
+      ],
+      "kernel": "sv_worker_pkt_m01",
+      "plio": 0,
+      "port": 8,
+      "plio_in": "p0_in",
+      "plio_out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0"
+    },
+    {
+      "index": 9,
+      "mask": 2,
+      "mask_hex": "0x02",
+      "bodies": [
+        "GEMM"
+      ],
+      "kernel": "sv_worker_pkt_m02",
+      "plio": 1,
+      "port": 0,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 10,
+      "mask": 4,
+      "mask_hex": "0x04",
+      "bodies": [
+        "STENCIL"
+      ],
+      "kernel": "sv_worker_pkt_m04",
+      "plio": 1,
+      "port": 1,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 11,
+      "mask": 8,
+      "mask_hex": "0x08",
+      "bodies": [
+        "LUT"
+      ],
+      "kernel": "sv_worker_pkt_m08",
+      "plio": 1,
+      "port": 2,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 12,
+      "mask": 16,
+      "mask_hex": "0x10",
+      "bodies": [
+        "PERMUTE"
+      ],
+      "kernel": "sv_worker_pkt_m10",
+      "plio": 1,
+      "port": 3,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 13,
+      "mask": 32,
+      "mask_hex": "0x20",
+      "bodies": [
+        "SEGOPS"
+      ],
+      "kernel": "sv_worker_pkt_m20",
+      "plio": 1,
+      "port": 4,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 14,
+      "mask": 64,
+      "mask_hex": "0x40",
+      "bodies": [
+        "TAPMOD"
+      ],
+      "kernel": "sv_worker_pkt_m40",
+      "plio": 1,
+      "port": 5,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 15,
+      "mask": 128,
+      "mask_hex": "0x80",
+      "bodies": [
+        "HEAD"
+      ],
+      "kernel": "sv_worker_pkt_m80",
+      "plio": 1,
+      "port": 6,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 16,
+      "mask": 1,
+      "mask_hex": "0x01",
+      "bodies": [
+        "CONV"
+      ],
+      "kernel": "sv_worker_pkt_m01",
+      "plio": 1,
+      "port": 7,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 17,
+      "mask": 2,
+      "mask_hex": "0x02",
+      "bodies": [
+        "GEMM"
+      ],
+      "kernel": "sv_worker_pkt_m02",
+      "plio": 1,
+      "port": 8,
+      "plio_in": "p1_in",
+      "plio_out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1"
+    },
+    {
+      "index": 18,
+      "mask": 4,
+      "mask_hex": "0x04",
+      "bodies": [
+        "STENCIL"
+      ],
+      "kernel": "sv_worker_pkt_m04",
+      "plio": 2,
+      "port": 0,
+      "plio_in": "p2_in",
+      "plio_out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2"
+    },
+    {
+      "index": 19,
+      "mask": 8,
+      "mask_hex": "0x08",
+      "bodies": [
+        "LUT"
+      ],
+      "kernel": "sv_worker_pkt_m08",
+      "plio": 2,
+      "port": 1,
+      "plio_in": "p2_in",
+      "plio_out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2"
+    },
+    {
+      "index": 20,
+      "mask": 16,
+      "mask_hex": "0x10",
+      "bodies": [
+        "PERMUTE"
+      ],
+      "kernel": "sv_worker_pkt_m10",
+      "plio": 2,
+      "port": 2,
+      "plio_in": "p2_in",
+      "plio_out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2"
+    },
+    {
+      "index": 21,
+      "mask": 32,
+      "mask_hex": "0x20",
+      "bodies": [
+        "SEGOPS"
+      ],
+      "kernel": "sv_worker_pkt_m20",
+      "plio": 2,
+      "port": 3,
+      "plio_in": "p2_in",
+      "plio_out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2"
+    },
+    {
+      "index": 22,
+      "mask": 64,
+      "mask_hex": "0x40",
+      "bodies": [
+        "TAPMOD"
+      ],
+      "kernel": "sv_worker_pkt_m40",
+      "plio": 2,
+      "port": 4,
+      "plio_in": "p2_in",
+      "plio_out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2"
+    },
+    {
+      "index": 23,
+      "mask": 128,
+      "mask_hex": "0x80",
+      "bodies": [
+        "HEAD"
+      ],
+      "kernel": "sv_worker_pkt_m80",
+      "plio": 2,
+      "port": 5,
+      "plio_in": "p2_in",
+      "plio_out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2"
+    },
+    {
+      "index": 24,
+      "mask": 1,
+      "mask_hex": "0x01",
+      "bodies": [
+        "CONV"
+      ],
+      "kernel": "sv_worker_pkt_m01",
+      "plio": 2,
+      "port": 6,
+      "plio_in": "p2_in",
+      "plio_out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2"
+    },
+    {
+      "index": 25,
+      "mask": 2,
+      "mask_hex": "0x02",
+      "bodies": [
+        "GEMM"
+      ],
+      "kernel": "sv_worker_pkt_m02",
+      "plio": 2,
+      "port": 7,
+      "plio_in": "p2_in",
+      "plio_out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2"
+    },
+    {
+      "index": 26,
+      "mask": 4,
+      "mask_hex": "0x04",
+      "bodies": [
+        "STENCIL"
+      ],
+      "kernel": "sv_worker_pkt_m04",
+      "plio": 3,
+      "port": 0,
+      "plio_in": "p3_in",
+      "plio_out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3"
+    },
+    {
+      "index": 27,
+      "mask": 8,
+      "mask_hex": "0x08",
+      "bodies": [
+        "LUT"
+      ],
+      "kernel": "sv_worker_pkt_m08",
+      "plio": 3,
+      "port": 1,
+      "plio_in": "p3_in",
+      "plio_out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3"
+    },
+    {
+      "index": 28,
+      "mask": 16,
+      "mask_hex": "0x10",
+      "bodies": [
+        "PERMUTE"
+      ],
+      "kernel": "sv_worker_pkt_m10",
+      "plio": 3,
+      "port": 2,
+      "plio_in": "p3_in",
+      "plio_out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3"
+    },
+    {
+      "index": 29,
+      "mask": 32,
+      "mask_hex": "0x20",
+      "bodies": [
+        "SEGOPS"
+      ],
+      "kernel": "sv_worker_pkt_m20",
+      "plio": 3,
+      "port": 3,
+      "plio_in": "p3_in",
+      "plio_out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3"
+    },
+    {
+      "index": 30,
+      "mask": 64,
+      "mask_hex": "0x40",
+      "bodies": [
+        "TAPMOD"
+      ],
+      "kernel": "sv_worker_pkt_m40",
+      "plio": 3,
+      "port": 4,
+      "plio_in": "p3_in",
+      "plio_out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3"
+    },
+    {
+      "index": 31,
+      "mask": 128,
+      "mask_hex": "0x80",
+      "bodies": [
+        "HEAD"
+      ],
+      "kernel": "sv_worker_pkt_m80",
+      "plio": 3,
+      "port": 5,
+      "plio_in": "p3_in",
+      "plio_out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3"
+    },
+    {
+      "index": 32,
+      "mask": 1,
+      "mask_hex": "0x01",
+      "bodies": [
+        "CONV"
+      ],
+      "kernel": "sv_worker_pkt_m01",
+      "plio": 3,
+      "port": 6,
+      "plio_in": "p3_in",
+      "plio_out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3"
+    },
+    {
+      "index": 33,
+      "mask": 2,
+      "mask_hex": "0x02",
+      "bodies": [
+        "GEMM"
+      ],
+      "kernel": "sv_worker_pkt_m02",
+      "plio": 3,
+      "port": 7,
+      "plio_in": "p3_in",
+      "plio_out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3"
+    }
+  ],
+  "sources_sha256": "cacc7653b46b9a1287dfa44fc8f5822c045f16056b12430cfdaff83b5cb93121",
+  "templates": [
+    "sv_graph.cpp.in",
+    "sv_graph.h.in",
+    "sv_graph_pkt.h.in",
+    "sv_worker.cc.in",
+    "sv_worker_pkt.cc.in",
+    "sv_workers.h.in"
+  ],
+  "chunk_words": 128,
+  "plios": [
+    {
+      "index": 0,
+      "in": "p0_in",
+      "out": "p0_out",
+      "mm2s": "mm2s_p0",
+      "s2mm": "s2mm_p0",
+      "workers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "index": 1,
+      "in": "p1_in",
+      "out": "p1_out",
+      "mm2s": "mm2s_p1",
+      "s2mm": "s2mm_p1",
+      "workers": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "index": 2,
+      "in": "p2_in",
+      "out": "p2_out",
+      "mm2s": "mm2s_p2",
+      "s2mm": "s2mm_p2",
+      "workers": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "index": 3,
+      "in": "p3_in",
+      "out": "p3_out",
+      "mm2s": "mm2s_p3",
+      "s2mm": "s2mm_p3",
+      "workers": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    }
+  ]
+}

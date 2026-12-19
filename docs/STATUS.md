@@ -4,6 +4,10 @@
 
 SPLICE-V is presented through a manuscript, a board-connected demonstration and a versioned implementation. This page identifies what each artifact establishes and how to reproduce the checks packaged with the source.
 
+## TE0950 board verification
+
+The [34-worker hardware record](../hardware/te0950/slice34/) contains an ADF source snapshot, eight dispatcher classes, a compiler placement map, the platform descriptor and anonymized compiled files. The [G05 log extract](../hardware/te0950/slice34/evidence/g05.json) records five repetitions per suite on the physical board. The [reader checks](../hardware/te0950/slice34/#3-check-the-evidence-and-replay-the-dispatcher) cover worker assignments and integer responses. This test uses synthetic vectors and does not measure end-to-end inference.
+
 ## Artifact identities
 
 | Artifact | Role | Interpretation |

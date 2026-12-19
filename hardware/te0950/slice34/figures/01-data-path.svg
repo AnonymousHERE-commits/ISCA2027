@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940"><title>How a command reaches an AI Engine worker</title>
+<rect x="0" y="0" width="1600" height="940" rx="0" fill="#f6fafb" stroke="#f6fafb" stroke-width="1.5"/>
+<text x="48" y="49" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#00746f" font-weight="700" text-anchor="start">SPLICE-V     /     TE0950     /     VE2302</text>
+<text x="1552" y="49" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#51697a" font-weight="700" text-anchor="end">01   /   03</text>
+<text x="48" y="110" font-family="DejaVu Sans, sans-serif" font-size="43" fill="#102c43" font-weight="700" text-anchor="start">How a command reaches an AI Engine worker</text>
+<text x="48" y="151" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#51697a" font-weight="400" text-anchor="start">G05 uses four packet lanes. Each lane has one input mover, one output mover and a group of workers.</text>
+<rect x="48" y="194" width="327" height="191" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="68" y="230" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#245cac" font-weight="700" text-anchor="start">Arm processing system</text>
+<text x="68" y="266" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">PetaLinux  •  AArch64</text>
+<text x="68" y="295" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Python + XRT + native helper</text>
+<text x="68" y="324" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Open graph g and submit</text>
+<text x="68" y="353" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">the integer test vectors.</text>
+<rect x="48" y="475" width="327" height="152" rx="12" fill="#ffffff" stroke="#d3e2e8" stroke-width="1.5"/>
+<text x="68" y="511" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#00746f" font-weight="700" text-anchor="start">DDR buffers</text>
+<text x="68" y="547" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Command words in memory</text>
+<text x="68" y="576" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">Response words returned</text>
+<text x="68" y="605" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="400" text-anchor="start">for bitwise comparison.</text>
+<path d="M182 385L182 475" stroke="#00746f" stroke-width="3" fill="none"/>
+<path d="M182 475l6 -12l-12 0Z" fill="#00746f"/>
+<path d="M240 475L240 385" stroke="#245cac" stroke-width="3" fill="none"/>
+<path d="M240 385l-6 12l12 0Z" fill="#245cac"/>
+<text x="435" y="208" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="start">PL MOVERS</text>
+<text x="806" y="208" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#51697a" font-weight="700" text-anchor="start">AIE-ML PACKET GRAPH</text>
+<rect x="434" y="228" width="226" height="94" rx="12" fill="#ffffff" stroke="#245cac" stroke-width="1.5"/>
+<text x="455" y="264" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#245cac" font-weight="700" text-anchor="start">mm2s_p0</text>
+<text x="455" y="301" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#245cac" font-weight="700" text-anchor="start">s2mm_p0</text>
+<rect x="807" y="228" width="745" height="94" rx="12" fill="#e6effe" stroke="#245cac" stroke-width="1.5"/>
+<text x="828" y="264" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#245cac" font-weight="700" text-anchor="start">Split</text>
+<text x="828" y="301" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#245cac" font-weight="700" text-anchor="start">Merge</text>
+<path d="M660 256L807 256" stroke="#245cac" stroke-width="3" fill="none"/>
+<path d="M807 256l-12 6l0 -12Z" fill="#245cac"/>
+<path d="M807 295L660 295" stroke="#245cac" stroke-width="3" fill="none"/>
+<path d="M660 295l12 -6l0 12Z" fill="#245cac"/>
+<text x="733" y="247" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#245cac" font-weight="700" text-anchor="middle">p0_in</text>
+<text x="733" y="316" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#245cac" font-weight="700" text-anchor="middle">p0_out</text>
+<path d="M909 256L980 256" stroke="#245cac" stroke-width="3" fill="none"/>
+<path d="M980 256l-12 6l0 -12Z" fill="#245cac"/>
+<path d="M980 295L909 295" stroke="#245cac" stroke-width="3" fill="none"/>
+<path d="M909 295l12 -6l0 12Z" fill="#245cac"/>
+<rect x="980" y="238" width="550" height="74" rx="12" fill="#ffffff" stroke="#245cac" stroke-width="1.5"/>
+<text x="998" y="269" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#102c43" font-weight="700" text-anchor="start">Workers 0–8</text>
+<text x="998" y="296" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#51697a" font-weight="400" text-anchor="start">One opcode class per worker</text>
+<text x="1507" y="283" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#245cac" font-weight="700" text-anchor="end">9 cores</text>
+<path d="M404 275L434 275" stroke="#51697a" stroke-width="3" fill="none"/>
+<rect x="434" y="338" width="226" height="94" rx="12" fill="#ffffff" stroke="#00746f" stroke-width="1.5"/>
+<text x="455" y="374" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#00746f" font-weight="700" text-anchor="start">mm2s_p1</text>
+<text x="455" y="411" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#00746f" font-weight="700" text-anchor="start">s2mm_p1</text>
+<rect x="807" y="338" width="745" height="94" rx="12" fill="#dbf3ee" stroke="#00746f" stroke-width="1.5"/>
+<text x="828" y="374" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#00746f" font-weight="700" text-anchor="start">Split</text>
+<text x="828" y="411" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#00746f" font-weight="700" text-anchor="start">Merge</text>
+<path d="M660 366L807 366" stroke="#00746f" stroke-width="3" fill="none"/>
+<path d="M807 366l-12 6l0 -12Z" fill="#00746f"/>
+<path d="M807 405L660 405" stroke="#00746f" stroke-width="3" fill="none"/>
+<path d="M660 405l12 -6l0 12Z" fill="#00746f"/>
+<text x="733" y="357" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#00746f" font-weight="700" text-anchor="middle">p1_in</text>
+<text x="733" y="426" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#00746f" font-weight="700" text-anchor="middle">p1_out</text>
+<path d="M909 366L980 366" stroke="#00746f" stroke-width="3" fill="none"/>
+<path d="M980 366l-12 6l0 -12Z" fill="#00746f"/>
+<path d="M980 405L909 405" stroke="#00746f" stroke-width="3" fill="none"/>
+<path d="M909 405l12 -6l0 12Z" fill="#00746f"/>
+<rect x="980" y="348" width="550" height="74" rx="12" fill="#ffffff" stroke="#00746f" stroke-width="1.5"/>
+<text x="998" y="379" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#102c43" font-weight="700" text-anchor="start">Workers 9–17</text>
+<text x="998" y="406" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#51697a" font-weight="400" text-anchor="start">One opcode class per worker</text>
+<text x="1507" y="393" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#00746f" font-weight="700" text-anchor="end">9 cores</text>
+<path d="M404 385L434 385" stroke="#51697a" stroke-width="3" fill="none"/>
+<rect x="434" y="448" width="226" height="94" rx="12" fill="#ffffff" stroke="#ab490e" stroke-width="1.5"/>
+<text x="455" y="484" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#ab490e" font-weight="700" text-anchor="start">mm2s_p2</text>
+<text x="455" y="521" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#ab490e" font-weight="700" text-anchor="start">s2mm_p2</text>
+<rect x="807" y="448" width="745" height="94" rx="12" fill="#fff0df" stroke="#ab490e" stroke-width="1.5"/>
+<text x="828" y="484" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#ab490e" font-weight="700" text-anchor="start">Split</text>
+<text x="828" y="521" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#ab490e" font-weight="700" text-anchor="start">Merge</text>
+<path d="M660 476L807 476" stroke="#ab490e" stroke-width="3" fill="none"/>
+<path d="M807 476l-12 6l0 -12Z" fill="#ab490e"/>
+<path d="M807 515L660 515" stroke="#ab490e" stroke-width="3" fill="none"/>
+<path d="M660 515l12 -6l0 12Z" fill="#ab490e"/>
+<text x="733" y="467" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#ab490e" font-weight="700" text-anchor="middle">p2_in</text>
+<text x="733" y="536" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#ab490e" font-weight="700" text-anchor="middle">p2_out</text>
+<path d="M909 476L980 476" stroke="#ab490e" stroke-width="3" fill="none"/>
+<path d="M980 476l-12 6l0 -12Z" fill="#ab490e"/>
+<path d="M980 515L909 515" stroke="#ab490e" stroke-width="3" fill="none"/>
+<path d="M909 515l12 -6l0 12Z" fill="#ab490e"/>
+<rect x="980" y="458" width="550" height="74" rx="12" fill="#ffffff" stroke="#ab490e" stroke-width="1.5"/>
+<text x="998" y="489" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#102c43" font-weight="700" text-anchor="start">Workers 18–25</text>
+<text x="998" y="516" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#51697a" font-weight="400" text-anchor="start">One opcode class per worker</text>
+<text x="1507" y="503" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ab490e" font-weight="700" text-anchor="end">8 cores</text>
+<path d="M404 495L434 495" stroke="#51697a" stroke-width="3" fill="none"/>
+<rect x="434" y="558" width="226" height="94" rx="12" fill="#ffffff" stroke="#6844a0" stroke-width="1.5"/>
+<text x="455" y="594" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#6844a0" font-weight="700" text-anchor="start">mm2s_p3</text>
+<text x="455" y="631" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#6844a0" font-weight="700" text-anchor="start">s2mm_p3</text>
+<rect x="807" y="558" width="745" height="94" rx="12" fill="#f0eafa" stroke="#6844a0" stroke-width="1.5"/>
+<text x="828" y="594" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#6844a0" font-weight="700" text-anchor="start">Split</text>
+<text x="828" y="631" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#6844a0" font-weight="700" text-anchor="start">Merge</text>
+<path d="M660 586L807 586" stroke="#6844a0" stroke-width="3" fill="none"/>
+<path d="M807 586l-12 6l0 -12Z" fill="#6844a0"/>
+<path d="M807 625L660 625" stroke="#6844a0" stroke-width="3" fill="none"/>
+<path d="M660 625l12 -6l0 12Z" fill="#6844a0"/>
+<text x="733" y="577" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#6844a0" font-weight="700" text-anchor="middle">p3_in</text>
+<text x="733" y="646" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#6844a0" font-weight="700" text-anchor="middle">p3_out</text>
+<path d="M909 586L980 586" stroke="#6844a0" stroke-width="3" fill="none"/>
+<path d="M980 586l-12 6l0 -12Z" fill="#6844a0"/>
+<path d="M980 625L909 625" stroke="#6844a0" stroke-width="3" fill="none"/>
+<path d="M909 625l12 -6l0 12Z" fill="#6844a0"/>
+<rect x="980" y="568" width="550" height="74" rx="12" fill="#ffffff" stroke="#6844a0" stroke-width="1.5"/>
+<text x="998" y="599" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#102c43" font-weight="700" text-anchor="start">Workers 26–33</text>
+<text x="998" y="626" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#51697a" font-weight="400" text-anchor="start">One opcode class per worker</text>
+<text x="1507" y="613" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#6844a0" font-weight="700" text-anchor="end">8 cores</text>
+<path d="M404 605L434 605" stroke="#51697a" stroke-width="3" fill="none"/>
+<path d="M404 275L404 605" stroke="#51697a" stroke-width="3" fill="none"/>
+<path d="M375 549L404 549" stroke="#51697a" stroke-width="3" fill="none"/>
+<rect x="48" y="700" width="1504" height="137" rx="12" fill="#102c43" stroke="#102c43" stroke-width="1.5"/>
+<text x="72" y="740" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#ffffff" font-weight="700" text-anchor="start">Also linked in programmable logic</text>
+<text x="73" y="780" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#a5e8dc" font-weight="700" text-anchor="start">Reserve     •     Linkage     •     Gate     •     Exchange1     •     Exchange2</text>
+<text x="73" y="813" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#ffffff" font-weight="400" text-anchor="start">The G05 comparison exercises the dispatcher path. Separate tests are needed for these five engines.</text>
+<path d="M48 867L1552 867" stroke="#d3e2e8" stroke-width="3" fill="none"/>
+<text x="48" y="907" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#51697a" font-weight="400" text-anchor="start">Each direction uses four 32-bit PLIOs at a 300 MHz design target. Arrows trace command and response traffic.</text></svg>
